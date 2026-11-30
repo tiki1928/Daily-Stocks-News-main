@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-11-30T21:59:57.293314",
+  "count": 20,
+  "news": [
+    {
+      "title": "Hackers Morph Exposed AI Models Into Tools for Cybercrime",
+      "description": "Researchers uncovered a unique technique to subvert safety guardrails.",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-10-22/hackers-morph-exposed-ai-models-into-tools-for-cybercrime",
+      "publishedAt": "Thu, 22 Oct 2026 12:46:48 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "17dbb9227372916dfb2f226dc877db25"
+    },
+    {
+      "title": "地平线CEO余凯：边缘计算是自动驾驶的技术基石",
+      "description": "作者：权小星\n　　随着人工智能行业的发展，以及应用场景的铺开，人工智能在加速融入到人们的生活、生产流程，而且随着人工智能产品的更新换代、智能计算场景的多样化，在对于人工智能硬件、算法及芯片的要求提高的同时，人工智能的主要攻坚方向也从云端向边缘侧迁移。\n　　可....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ifxeuwwr7419616.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 05:54:17 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "df920d5587ccf451e91b844caef3eaaa"
+    },
+    {
+      "title": "赚了10亿美金，陌陌却不是阿里投资的成功案例？",
+      "description": "原标题：赚了10亿美金，陌陌却不是阿里的成功案例？| 前操盘手回忆（五）\n　　虎嗅注：本文是《阿里投资：一个昔日操盘者的回忆和思考》的第五篇。在前面的章节里，张鸿平讲述了阿里投天宇朗通、投陌陌、投快的的故事。一个急需解答的问题或许是，作为产业资本，到底该如何衡....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6656954.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 04:38:57 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "577c855f6a4126a63ce896b54b1797f8"
+    },
+    {
+      "title": "解密阿里合伙人 “接班人”创新样本",
+      "description": "作者：李立\n　　刚在杭州落幕的阿里巴巴2018全球投资者大会，是阿里巴巴宣布“传承计划”之后的第一次投资者大会。作为阿里巴巴传承计划的重要基石，阿里独特的合伙人制度成为投资人和外界关注的焦点。\n　　表面上看，传承计划的直接体现是创始人马云交棒现任CEO 张勇，背后则....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6563740.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 03:42:46 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "fa033c8285014b7d9cad074a9c14c818"
+    },
+    {
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "description": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "publishedAt": "Sat, 28 Nov 2026 14:00:01 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "41b5a263b7ae4e0ce7d9059f995e44ce"
+    },
+    {
+      "title": "「机器人黑手党」要来了，这群从 DeepMind 出走的人，正在搅动硅谷",
+      "description": "<section style=\"text-align: center; margin: 16px 16px 0px; line-height: 1.75em;\"><span style=\"color: #888888;\"><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261130/6b0d773e20032.jpg?imageMogr2/quality/90\" style",
+      "url": "https://www.leiphone.com/category/robot/UkImYjWVGQylI4iz.html",
+      "publishedAt": "Mon, 30 Nov 2026 21:20:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "d5fff3211d1ddac32cd13125995e0a64"
+    },
+    {
+      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+      "description": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "publishedAt": "Mon, 30 Nov 2026 21:16:20 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "acb9bee1e3eb383b992b1837ca6b342e"
+    },
+    {
+      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+      "description": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+      "publishedAt": "Mon, 30 Nov 2026 21:11:33 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "d232372efbb9c1839145068edcff49c1"
+    },
+    {
+      "title": "Samsung Heavy Hopes to Build World’s First Large Floating Data Center in Texas",
+      "description": "South Korean shipbuilder Samsung Heavy Industries Co. said it expects to win an order for the world’s first large floating data center in the US, testing an alternative for an industry that’s facing a growing backlash.",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/samsung-heavy-hopes-to-build-world-s-first-large-floating-data-center-in-texas",
+      "publishedAt": "Mon, 30 Nov 2026 21:00:00 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "5f460e05ec711e6416d79e0b8e975ad2"
+    },
+    {
+      "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+      "description": "Shoppers turned out in force on Friday, a promising sign for retailers heading into the year's most important sales stretch.",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
+      "publishedAt": "Mon, 30 Nov 2026 20:53:28 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "1cc28dff6fcf143106b1c89d658f6974"
+    },
+    {
+      "title": "SpaceX to Use Bloom Energy Systems at Huge Texas Data Center",
+      "description": "SpaceX plans to use Bloom Energy Corp. systems to power a $24 billion super-compute facility at the rocket company’s main hub in Texas, according to an air quality permit filed with a regulator in the state.",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/spacex-to-use-bloom-energy-systems-at-massive-texas-data-center",
+      "publishedAt": "Mon, 30 Nov 2026 20:52:06 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "c96731df27b70f6476e52cd0c0a5cf88"
+    },
+    {
+      "title": "US Warns Firms of Deterioration in China's Investment Climate",
+      "description": "Bloomberg's Nick Wadhams said that a new advisory warning from several government agencies about 'significant deterioration' of China's investment climate comes down to conflict between US and Chinese business laws, as China threatens to exert legal ",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/us-warns-of-deterioration-in-china-investment-climate-video",
+      "publishedAt": "Mon, 30 Nov 2026 20:51:55 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "fda1ba7d432069306fd7745a88178528"
+    },
+    {
+      "title": "U.S. crude oil posts biggest monthly loss since March 2020",
+      "description": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
+      "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "publishedAt": "Mon, 30 Nov 2026 20:13:09 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "ebc4c77976dcbd6eababd7ac6ade25be"
+    },
+    {
+      "title": "Investing In Piping Of Energy Market: Baiocchi",
+      "description": "Paul Baiocchi, head of fund strategy at SS&amp;C ALPS Advisors, joins Scarlet Fu and Eric Balchunas on “Bloomberg ETF IQ.” They discuss the Alerian MLP ETF (ticker: AMLP), the Alerian Energy Infrastructure ETF (ticker: ENFR), and the challenges of in",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/investing-in-piping-of-energy-market-baiocchi-video",
+      "publishedAt": "Mon, 30 Nov 2026 20:03:44 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "ef8ee396a7fc84351fd612bae1382f1c"
+    },
+    {
+      "title": "AI In Healthcare Good For Portfolio, Society: Nardini",
+      "description": "Paisley Nardini, head of investment strategy at Tema ETFs, joins Scarlet Fu and Eric Balchunas on “Bloomberg ETF IQ.” They discuss the growth opportunities in the healthcare sector, the dangers of passively managed ETFs, and her belief that AI adopti",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/ai-in-healthcare-good-for-portfolio-society-nardini-video",
+      "publishedAt": "Mon, 30 Nov 2026 19:59:00 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "9da156ca6a684c8baba85fe17f398bf6"
+    },
+    {
+      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "description": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
+      "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+      "publishedAt": "Mon, 30 Nov 2026 19:51:29 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "30cc813d787837b819c99b03f5d3fd1e"
+    },
+    {
+      "title": "Buying-The-Dip, NBA-Tied ETFs, Korean Exposure, Energy Supply Funds",
+      "description": "\"Bloomberg ETF IQ\" focuses on the opportunities, risks and current trends tied to the trillions of dollars in the global exchange traded funds industry. Today's guests: TEMA ETFs Head of Investment Strategy Paisley Nardini, SS&amp;C Alps Advisors Hea",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/etf-iq-11-30-2026-video",
+      "publishedAt": "Mon, 30 Nov 2026 19:37:49 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "e28e5e7f7b4817379669d4bb204bdf4b"
+    },
+    {
+      "title": "Still Unclear 'Who Dropped The Ball' On Nvidia Chips, Says Rep. Issa",
+      "description": "Republican Representative Darrell Issa of California talked about Jensen Huang’s upcoming congressional hearings.  Issa, who serves as the vice chair on the House Foreign Affairs Committee, said that it is still unclear 'who dropped the ball' on Nvid",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/unclear-who-dropped-the-ball-on-nvidia-chips-says-issa-video",
+      "publishedAt": "Mon, 30 Nov 2026 19:19:13 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "16d0f2dc9011aaa889601b11c3299aa8"
+    },
+    {
+      "title": "Healthcare Unicorn Faces Second Security Incident in Months",
+      "description": "Assort Health’s AI platform was compromised on Nov. 9, the second security incident at the startup in months, according to documents seen by Bloomberg and people familiar with the matter.",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/healthcare-unicorn-faces-second-security-incident-in-months",
+      "publishedAt": "Mon, 30 Nov 2026 19:18:13 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "e306d12bbd8cbd229ad947feeaa46090"
+    },
+    {
+      "title": "Nvidia Tightens Security as Huang Heads to Capitol Hill",
+      "description": "Bloomberg’s Ed Ludlow looks at Nvidia’s overhaul of its export-control and national-security compliance as CEO Jensen Huang prepares to face lawmakers on Capitol Hill. Plus, Anthropic CEO Dario Amodei calls for new AI safety rules as the company dela",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/bloomberg-tech-11-30-2026-video",
+      "publishedAt": "Mon, 30 Nov 2026 19:10:46 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "11e8613cc613b9d857e56a6062f4570d"
+    }
+  ]
+}
