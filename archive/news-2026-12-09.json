@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-09T23:54:27.431030",
+  "count": 20,
+  "news": [
+    {
+      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "description": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "publishedAt": "Wed, 09 Dec 2026 23:53:13 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "f96aaa2976558dff48293c772bbdb8ae"
+    },
+    {
+      "title": "苹果 CEO 特努斯到访法国，和带 iPhone 上太空的宇航员见面",
+      "description": "<p>IT之家 12 月 10 日消息，苹果公司 CEO 约翰 · 特努斯（John Ternus）借此次巴黎之行，重点展示了法国团队在缩小“灵动岛”尺寸以及提升设备安全性方面所做出的贡献。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/e2ffcda5-a344-449e-bccb-c7128ab013b4.jpg?x-b",
+      "url": "https://www.ithome.com/1/039/589.htm",
+      "publishedAt": "Wed, 09 Dec 2026 23:49:22 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "4370bf3e152cc03cc1fde24db7793a1f"
+    },
+    {
+      "title": "苹果发布 2026 年美国区 App Store 年度榜单：ChatGPT 连续两年登顶免费 iPhone 应用榜",
+      "description": "<p>IT之家 12 月 10 日消息，苹果当地时间 12 月 9 日发布了 2026 年美国区下载量最高的应用和游戏年度榜单，OpenAI 的 ChatGPT 在免费 iPhone 应用中位居榜首。这也是这款 AI 聊天机器人连续第二年登顶。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2025/9/b1d725a2-585f-483b",
+      "url": "https://www.ithome.com/1/039/587.htm",
+      "publishedAt": "Wed, 09 Dec 2026 23:31:56 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "4b55f4f26fd4334cd40cd0e83fd3c9b8"
+    },
+    {
+      "title": "Nscale Pauses Construction of a Major Data Center for Anthropic",
+      "description": "Nscale Plc is pausing construction on a crucial data center project in West Virginia that will support Anthropic PBC.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+      "publishedAt": "Wed, 09 Dec 2026 23:29:02 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "08174bcbf657fd0e834dd0790e6c0cfd"
+    },
+    {
+      "title": "不再只靠英伟达？5 家顶尖 AI 巨头携手博通秘密研发定制芯片",
+      "description": "<p>IT之家 12 月 10 日消息，在最新财报电话会议上，博通（Broadcom）披露称正与 5 家前沿大模型开发商合作，<strong>共同制定自研 XPU 芯片的发展路线图，相关产品计划于 2029 年及以后陆续部署，从而帮助其进一步降低对英伟达芯片的依赖。</strong></p><p>XPU 是博通面向云厂商和 AI 企业提供的定制化加速芯片，可根据客户的模型架构与算力需求进行专门设计。</p><p>与通用 GPU 相比，这类芯片在能效比和单位成本上更具优势，近年来成为大模型厂商降低",
+      "url": "https://www.ithome.com/1/039/586.htm",
+      "publishedAt": "Wed, 09 Dec 2026 23:26:19 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "be4aa7a61801871f3c18c99bf2b0efa6"
+    },
+    {
+      "title": "IT早报 1210：英伟达将 CEO 黄仁勋年薪降至 1 美元；华为辟谣余承东不再直管 AI 大模型业务；顺丰回应被曝明知骗局仍配合发货；《流浪地球 3》首支片段发布...",
+      "description": "<p>“IT早报”时间，大家好，现在是 2026 年 12 月 10 日星期四，今天的重要科技资讯有：</p><h2>1. 英伟达将 CEO 黄仁勋的年薪降至 1 美元，2028 财年结束前无任何奖金</h2><p>黄仁勋在经历辞职风波后，不仅拿起了 1 美元年薪，还失去了未来的现金和股权激励。而临危受命的女 CEO 克雷斯则获得了价值不菲的现金和股票奖励。&gt;&gt; <a href=\"https://www.ithome.com/1/039/578.htm\" target=\"_blank",
+      "url": "https://www.ithome.com/1/039/585.htm",
+      "publishedAt": "Wed, 09 Dec 2026 23:25:59 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "0d79f4f25320c3a0dc76b6cb48d54f16"
+    },
+    {
+      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "description": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.",
+      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "publishedAt": "Wed, 09 Dec 2026 23:24:09 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "d20d4dd1c7a86a39306c0e5d14d21e5a"
+    },
+    {
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "description": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "publishedAt": "Wed, 09 Dec 2026 23:12:12 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "988423f48c010644528e186854e78212"
+    },
+    {
+      "title": "Spotify 将裁员约 400 人，联席 CEO 坦言音乐行业正经历巨变",
+      "description": "<p>IT之家 12 月 10 日消息，当地时间 9 日，Spotify 宣布将通过重组<strong>裁减 5% 的员工，涉及约 400 人</strong>。生成式 AI 引发的盗版担忧，也给音乐行业带来了新的挑战。</p><p>Spotify 联席 CEO 亚历克斯 · 诺斯特伦和古斯塔夫 · 瑟德斯特伦在致员工的信息中透露，公司还计划在部分国家调整业务，或将在 2027 年影响约 250 个岗位。</p><p>两位联席 CEO 坦言：“自盗版音乐盛行和行业转向移动端以来，我们的行业正经历",
+      "url": "https://www.ithome.com/1/039/582.htm",
+      "publishedAt": "Wed, 09 Dec 2026 23:11:00 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "231e58422fe1ea6208009b3d3e454619"
+    },
+    {
+      "title": "OpenAI 在 ChatGPT 中上线新的干预机制，可自动发出警告并终止有害对话",
+      "description": "<p>IT之家 12 月 10 日消息，当地时间周三，OpenAI 宣布在 ChatGPT 聊天机器人中上线新的干预机制，以便更快速地阻断“潜在有害的互动”。这些措施包括自动发出警告、终止对话以及限制账户访问。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2025/9/b1d725a2-585f-483b-880d-47b62417e4f",
+      "url": "https://www.ithome.com/1/039/581.htm",
+      "publishedAt": "Wed, 09 Dec 2026 23:09:11 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "acaa39bfe01ebc2530e79ffc32aae881"
+    },
+    {
+      "title": "微软晒 2026 年 Win11 游戏改进成绩单：启动提速 10 倍、帧率可涨 15%",
+      "description": "<p>IT之家 12 月 10 日消息，微软昨日（12 月 9 日）发布博文，回顾了 2026 年改进 Windows 11 PC 游戏体验的相关成果，<strong>并表示今年重点是让游戏启动更快，画面更清晰、运行更流畅，以及更称手的开发者工具。</strong></p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12",
+      "url": "https://www.ithome.com/1/039/580.htm",
+      "publishedAt": "Wed, 09 Dec 2026 23:08:58 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "cafa6b4c9ebfaf83e8553648ded54e0f"
+    },
+    {
+      "title": "OpenAI 公布 ChatGPT 单次查询能耗数据：耗电中位数约 0.33 瓦时",
+      "description": "<p>IT之家 12 月 10 日消息，当地时间 12 月 9 日（周三），OpenAI 发布了一份报告，公布了他们对 2026 年 7 月处理一次 ChatGPT 或 Codex 查询所耗费的电量和水量的“最佳估算值”。这些数据基于真实请求和数据中心记录得出。OpenAI 表示，对于一次普通（中位数）查询，耗电量约为 0.33 瓦时，“相当于一台电视开机 15 秒的耗电量”，而在数据中心内的耗水量仅为 0.002 毫升，“大概只有一粒芝麻那么大”。</p><p style=\"text-alig",
+      "url": "https://www.ithome.com/1/039/579.htm",
+      "publishedAt": "Wed, 09 Dec 2026 23:01:02 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "9a0615720367745d84a16c70370e5351"
+    },
+    {
+      "title": "Chip Pioneer Tsu-Jae King Liu on Current AI Landscape",
+      "description": "Tsu-Jae King Liu discusses whether AI spending can deliver adequate returns as leading-edge chip costs rise. Liu says companies are increasingly partnering to co-optimize software and hardware, citing Adobe working with Apple and NVIDIA to tailor cre",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/chip-pioneer-tsu-jae-king-liu-on-current-ai-landscape-video",
+      "publishedAt": "Wed, 09 Dec 2026 23:01:02 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "46602498ca6f495ce37f6483a8da55e2"
+    },
+    {
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "description": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "publishedAt": "Wed, 09 Dec 2026 22:59:12 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "b90d16dfec22650cf2d9cda6cf412232"
+    },
+    {
+      "title": "Fed Raises Rates as Warsh Signals More Hikes in 2027",
+      "description": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Georgetown Psaros Center for Financial Markets & Policy Distinguished Fellow Lael Brain",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/the-close-12-9-2026-video",
+      "publishedAt": "Wed, 09 Dec 2026 22:49:04 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "98e7cc192d0101725a43f5b7f18b15b5"
+    },
+    {
+      "title": "Libby Leffler on Tech Earnings, AI Capex Outlook",
+      "description": "Libby Leffler, Founder and CEO of First, says that the Federal Reserve’s rate increase and projections for further hikes raise the cost of financing AI investment. Leffler says the AI trade is dividing between companies using AI to generate revenue a",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/libby-leffler-on-tech-earnings-ai-capex-outlook-video",
+      "publishedAt": "Wed, 09 Dec 2026 22:47:44 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "5689014a2582cd433cea680f664185ff"
+    },
+    {
+      "title": "英伟达将 CEO 黄仁勋的年薪降至 1 美元，2028 财年结束前无任何奖金",
+      "description": "<p>IT之家 12 月 10 日消息，英伟达（Nvidia）在当地时间周三提交的一份文件中宣布，黄仁勋的年度基本工资将降至 1 美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 6.7 元人民币）</span>，并且在 2028 财年结束前，不再领取任何额外的现金激励或股权奖励。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/",
+      "url": "https://www.ithome.com/1/039/578.htm",
+      "publishedAt": "Wed, 09 Dec 2026 22:46:45 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "d5ba0df7ee253369b364236eb2c94cc8"
+    },
+    {
+      "title": "OpenAI Is Testing Ability for AI Tool to Make Outbound Calls",
+      "description": "OpenAI is testing a feature that would let its artificial intelligence agent, Dots, place outbound phone calls on users’ behalf, following other tech companies in the race to create increasingly capable personal assistants.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls",
+      "publishedAt": "Wed, 09 Dec 2026 22:41:34 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "96889e7e72b45937310a7787066b4231"
+    },
+    {
+      "title": "Former Fed Chair Brainard on Fed’s Interest Rate Decision",
+      "description": "Lael Brainard said the Fed’s projections showed a committee determined to bring inflation down. Brainard characterized the decision and projections as an appropriately hawkish message, indicating further tightening is ahead. She speaks with Romaine B",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/former-fed-chair-brainard-on-fed-s-rate-decision-video",
+      "publishedAt": "Wed, 09 Dec 2026 22:41:30 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "bf514e624830413d9be0ac1d26a0a369"
+    },
+    {
+      "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+      "description": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "publishedAt": "Wed, 09 Dec 2026 22:35:23 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "a01edbcae071abebeb87b65ab7bd0187"
+    }
+  ]
+}
