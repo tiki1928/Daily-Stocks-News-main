@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-13T00:54:58.772975",
+  "count": 20,
+  "news": [
+    {
+      "title": "Huang’s Chip Controls Turn Nvidia Into World’s AI Gatekeeper",
+      "description": "Nvidia Corp.’s push to prevent chip smuggling and assert more control over its technology threatens to bring a far-reaching consequence: turning the company into a global gatekeeper for artificial intelligence computing.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+      "publishedAt": "Thu, 10 Dec 2026 18:45:00 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "8188c0056629effb943db251333f3b31"
+    },
+    {
+      "title": "Nvidia’s China problem: A map through the indictments",
+      "description": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech",
+      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+      "publishedAt": "Thu, 10 Dec 2026 17:31:32 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "29f5819a7f28a6fb87bb87781f182557"
+    },
+    {
+      "title": "地平线CEO余凯：边缘计算是自动驾驶的技术基石",
+      "description": "作者：权小星\n　　随着人工智能行业的发展，以及应用场景的铺开，人工智能在加速融入到人们的生活、生产流程，而且随着人工智能产品的更新换代、智能计算场景的多样化，在对于人工智能硬件、算法及芯片的要求提高的同时，人工智能的主要攻坚方向也从云端向边缘侧迁移。\n　　可....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ifxeuwwr7419616.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 05:54:17 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "df920d5587ccf451e91b844caef3eaaa"
+    },
+    {
+      "title": "赚了10亿美金，陌陌却不是阿里投资的成功案例？",
+      "description": "原标题：赚了10亿美金，陌陌却不是阿里的成功案例？| 前操盘手回忆（五）\n　　虎嗅注：本文是《阿里投资：一个昔日操盘者的回忆和思考》的第五篇。在前面的章节里，张鸿平讲述了阿里投天宇朗通、投陌陌、投快的的故事。一个急需解答的问题或许是，作为产业资本，到底该如何衡....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6656954.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 04:38:57 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "577c855f6a4126a63ce896b54b1797f8"
+    },
+    {
+      "title": "解密阿里合伙人 “接班人”创新样本",
+      "description": "作者：李立\n　　刚在杭州落幕的阿里巴巴2018全球投资者大会，是阿里巴巴宣布“传承计划”之后的第一次投资者大会。作为阿里巴巴传承计划的重要基石，阿里独特的合伙人制度成为投资人和外界关注的焦点。\n　　表面上看，传承计划的直接体现是创始人马云交棒现任CEO 张勇，背后则....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6563740.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 03:42:46 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "fa033c8285014b7d9cad074a9c14c818"
+    },
+    {
+      "title": "英国人工智能安全研究所发布首批《前沿 AI 模型安全开发技术指南》，面向社会征求意见",
+      "description": "<p>IT之家 12 月 13 日消息，据外媒 The Decoder 报道，英国人工智能安全研究所（AISI）近日发布首批《前沿 AI 模型安全开发技术指南》，旨在为开发能力最强的 AI 系统制定更完善的安全规范。</p><p>IT之家注意到，此次公布的《技术指南》目前处于征求意见阶段，相应《指南》主要涉及“高风险 AI 内部应用监控”、“自动化 AI 研究透明度”，以及“重大项目关键阶段前的风险记录”三大领域，针对“如何监控前沿 AI 系统的高风险内部使用场景”、“如何提高自动化 AI 研发",
+      "url": "https://www.ithome.com/1/041/085.htm",
+      "publishedAt": "Sun, 13 Dec 2026 00:42:07 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "3f3bde745a6c9f27551888e357cc7c98"
+    },
+    {
+      "title": "小米 AI 音箱、智能家庭面板、Xiaomi Sound Move 等停止更新维护",
+      "description": "<p>IT之家 12 月 13 日消息，小米官网安全中心现更新智能硬件产品终止软件支持产品列表。IT之家注意到，物联网产品板块显示，多款智能音箱停止更新维护，具体如下：</p><blockquote><ul class=\"medium-size list-paddingleft-2\"><li><p>小爱音箱 mini</p></li><li><p>小米小爱音箱 Play (LX05)</p></li><li><p>Redmi 小爱音箱 Play</p></li><li><p>小米小爱音箱万能遥控",
+      "url": "https://www.ithome.com/1/041/083.htm",
+      "publishedAt": "Sun, 13 Dec 2026 00:37:41 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "ef7dbf00d24d8c068edda396fa11f9cf"
+    },
+    {
+      "title": "极星汽车与 Meta 达成合作，用户可在部分地区利用 Muse AI 智能体安排购车试驾",
+      "description": "<p>IT之家 12 月 13 日消息，极星（Polestar）宣布与 Meta 合作，用户可以在 Meta Muse 通过文字聊天或语音指令了解极星旗下电动汽车、比较不同车型及配置，甚至直接预约试驾，无须再手动浏览官方网站或填写预约表格。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/4fed3d56-18f",
+      "url": "https://www.ithome.com/1/041/082.htm",
+      "publishedAt": "Sun, 13 Dec 2026 00:35:34 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "f8946567234aaecdce8703e2be44b078"
+    },
+    {
+      "title": "OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主执行多步骤任务",
+      "description": "<p>IT之家 12 月 13 日消息，OpenAI 解释了 Codex 的“持续模式”（Persistent Mode）是如何设计来处理多步骤任务的，而无需在每一步都等待新的提示词。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/ae59236a-8245-449e-ab9f-bb09ea3353c2.png?x-bce-",
+      "url": "https://www.ithome.com/1/041/080.htm",
+      "publishedAt": "Sun, 13 Dec 2026 00:22:09 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "055e89a5d89244ef0f5ef12ff7cda92d"
+    },
+    {
+      "title": "OpenAI、Anthropic 前安全团队成员呼吁立法，以约束前沿 AI 研发",
+      "description": "<p>IT之家 12 月 13 日消息，据 TechCrunch 报道，上周，两名前安全员工（分别来自 Anthropic 和 OpenAI）宣布，计划将他们为人工智能安全所做的抗争带出实验室，进入立法领域。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2025/11/62b5ea8d-908b-4cef-8fe9-837cb9190d6",
+      "url": "https://www.ithome.com/1/041/079.htm",
+      "publishedAt": "Sun, 13 Dec 2026 00:10:35 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "f095e82193f0d17ea396ee6befa313ee"
+    },
+    {
+      "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
+      "description": "Australian Prime Minister Anthony Albanese will seek assurances from top artificial intelligence leaders that they are helping to strengthen online security after a wave of cyberassaults on some of the nation’s companies and public services.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders",
+      "publishedAt": "Sun, 13 Dec 2026 00:07:45 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "80f36dfbf932662c1fe864c33720de70"
+    },
+    {
+      "title": "华为何刚：华为智能穿戴从 2022 年起，在土耳其已连续多年稳居市场销量第一",
+      "description": "<p>IT之家 12 月 13 日消息，华为董事、终端 BG CEO 何刚昨晚发文，介绍了自己出差到伊斯坦布尔，并逛了逛 Marmara Forum 华为门店的经历。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/fa5c2589-bdce-4633-af55-fae75699b211.png?x-bce-process=i",
+      "url": "https://www.ithome.com/1/041/078.htm",
+      "publishedAt": "Sun, 13 Dec 2026 00:03:26 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "bba5b2bb8d5357a187843e47ef84b8cb"
+    },
+    {
+      "title": "Anthropic 限制 AI 密码学研究，200 余名专家公开反对",
+      "description": "<p>IT之家 12 月 13 日消息，一群密码学专家和学者正强烈抨击 Anthropic 限制其 AI 平台密码学研究的决定。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2025/11/62b5ea8d-908b-4cef-8fe9-837cb9190d66.png\" /></p><p>在一封公开信中，该团体表示，这些限制严重削弱了他",
+      "url": "https://www.ithome.com/1/041/077.htm",
+      "publishedAt": "Sun, 13 Dec 2026 00:01:49 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "2b0497c6a8eb51d00c347defb40ba372"
+    },
+    {
+      "title": "希捷明年 HDD 产能已售罄：持续涨价试探需求，毛利率攀升至 60%",
+      "description": "<p>IT之家 12 月 13 日消息，希捷（Seagate）未来一年的 HDD 产能已全部售罄，并据此敲定了出货量、交付时间表及定价。关于定价，该公司表示目前尚未触及产品的价格上限，因为客户愿意支付更高的价格。据 Digitimes 报道，尽管业界对 AI 基础设施支出存在一定情绪波动，但该公司的业务并未受到影响，市场供应短缺的现象依然普遍。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.i",
+      "url": "https://www.ithome.com/1/041/075.htm",
+      "publishedAt": "Sat, 12 Dec 2026 23:55:06 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "da38a4800b2209945f7cd323102c1f49"
+    },
+    {
+      "title": "CDPR 为《赛博朋克 2077》推出 2.51 版本补丁，将 18 名模组开发者列入制作人员名单",
+      "description": "<p>IT之家 12 月 13 日消息，CD Projekt Red 近日更新《赛博朋克 2077》游戏制作人员名单，将 18 名社区模组（Mod）开发者的名字加入其中，以表彰他们为游戏模组生态建设作出的贡献。这些开发者此前参与制作了模组所依赖的开发工具、基础框架及相关文档。</p><p>据 GamesRadar 报道，此次调整随 12 月 8 日上线的 2.51 版本补丁推出。《赛博朋克 2》副游戏总监帕维尔 · 萨斯科（Paweł Sasko）随后在 X 平台公布了更新后的制作人员名单，并表",
+      "url": "https://www.ithome.com/1/041/073.htm",
+      "publishedAt": "Sat, 12 Dec 2026 23:48:06 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "628cebe14e280c0017285c150fbaa723"
+    },
+    {
+      "title": "CDPR 确认基努 · 里维斯将为《赛博朋克》全新动画《Cyberpunk：Night City Stories》强尼 · 银手配音",
+      "description": "<p>IT之家 12 月 13 日消息，CD Projekt Red 在 TGA 2026 中正式公布了《赛博朋克》系列全新动画作品《Cyberpunk: Night City Stories》，作品以《赛博朋克 2077》的世界观为背景，采用动画短篇合集形式，共包含 8 集独立故事，每集均采用不同的美术风格，计划于 2027 年独家登陆 Netflix。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"",
+      "url": "https://www.ithome.com/1/041/071.htm",
+      "publishedAt": "Sat, 12 Dec 2026 23:40:09 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "2b0e55151c653198cf0eacdeed253523"
+    },
+    {
+      "title": "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标",
+      "description": "<p>IT之家 12 月 13 日消息，在对 AWS 环境进行安全评估时，AI 智能体被电子游戏“带偏”了。在一项旨在探究此类干扰能否延缓 AI 驱动的网络攻击的实验中，这些智能体在玩游戏上耗费了大量的时间和资源。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/9c83d2e2-fa46-4362-b091-93454582",
+      "url": "https://www.ithome.com/1/041/070.htm",
+      "publishedAt": "Sat, 12 Dec 2026 23:37:29 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "bf02417efb80d355f0ef0887e79cfb6c"
+    },
+    {
+      "title": "《塞尔达传说：时之笛》重制版第三方 PC 移植项目 Longshot 取得新进展：性能改进、原生支持 Steam Deck 游戏掌机",
+      "description": "<p>IT之家 12 月 13 日消息，据外媒 wccftech 报道，《塞尔达传说：时之笛》重制版非官方 PC 移植项目 Longshot 近期取得重大进展，在游戏性能和画面表现方面均得到明显提升。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/0bda1f70-5954-4762-b439-acc98922",
+      "url": "https://www.ithome.com/1/041/069.htm",
+      "publishedAt": "Sat, 12 Dec 2026 23:33:03 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "f43652e77ad9d0a7f050731e2aae60b6"
+    },
+    {
+      "title": "美国得州三分之二拟建数据中心暂无客户，“幽灵”AI 项目或推高居民电价",
+      "description": "<p>IT之家 12 月 13 日消息，美国得克萨斯州的一个监管机构发现，在申请接入电网的 429 个数据中心中，有 286 个尚未找到客户，占申请总数的三分之二（67%）。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/4/f0ab67e6-9e71-4d95-ac65-31fa692dae0a.png?x-bce-proces",
+      "url": "https://www.ithome.com/1/041/068.htm",
+      "publishedAt": "Sat, 12 Dec 2026 23:25:52 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "4f8f9c249000994d3537bcb3cf13b0a3"
+    },
+    {
+      "title": "IT早报 1213：华为今年营收有望首破万亿；Kimi 与昇腾超节点完成训推适配；曝华为鸿蒙电脑侧载能力已开放；民航拟要求持新国标认证充电宝乘国际航班...",
+      "description": "<p>“IT早报”时间，大家好，现在是 2026 年 12 月 13 日星期日，今天的重要科技资讯有：</p><h2>1. 历史最高值！华为今年营收有望首破万亿元，徐直军称昇腾发货已超百万</h2><p>内容提到，华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。2026 年昇腾发货量突破百万，超出年初预期，未来 5 年昇腾有望取得 10 倍增长。&gt;&gt; <a href=\"https://www.ithome.com/1/040/831.",
+      "url": "https://www.ithome.com/1/041/067.htm",
+      "publishedAt": "Sat, 12 Dec 2026 23:24:10 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "87de309dfcdafb1d8fb91e72dab47074"
+    }
+  ]
+}
