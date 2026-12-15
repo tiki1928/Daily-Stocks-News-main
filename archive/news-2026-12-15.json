@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-15T06:11:19.656352",
+  "count": 20,
+  "news": [
+    {
+      "title": "爱诗科技发布新一代旗舰视频模型PixVerse V7，登顶Artificial Analysis双榜",
+      "description": "<p style=\"text-align: center;\"><img src=\"https://static.leiphone.com/uploads/new/images/20261215/6b20b16d0719d.png?imageView2/2/w/740\" /></p><p><strong>顶尖性能，精准控制，极速生成，推动高质量AI视频迈向规模化生产</strong></p><p>12月15日，全球领先的AI视频大模型公司爱诗科技（AIsphere）正式发布新一代旗舰视频生成模型P",
+      "url": "https://www.leiphone.com/category/industrynews/goQtpZFHRVAwdb7j.html",
+      "publishedAt": "Tue, 15 Dec 2026 11:24:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "3337ad85da0229060addcbe8eb6d4e3f"
+    },
+    {
+      "title": "可灵AI发布Kling 4.5 Preview，登顶LibTV、Higgsfield Arena双榜",
+      "description": "<p>12月14日夜间，可灵AI正式发布全新一代视频生成模型 Kling 4.5 Preview，对会员优先开放体验，并在专业AI视频创作平台LibTV全球联合首发。</p><p>12月15日早间，LibTV视频模型竞技场（LibTV Arena）盲测榜单显示，Kling 4.5 Preview以1175分登顶文生视频分榜，领先第二名Seedance 2.5（1122.4分）逾50分。</p><p><img src=\"https://static.leiphone.com/uploads/new",
+      "url": "https://www.leiphone.com/category/industrynews/WoopzzOnGQLD2eMy.html",
+      "publishedAt": "Tue, 15 Dec 2026 10:48:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "3e4274b4149e427aa32abebaaa33a6cb"
+    },
+    {
+      "title": "Apple智能正式上线，iPhone、iPad和Mac均可调用千问",
+      "description": "<p><br /></p><p>12月15日，Apple在中国正式上线 Apple 智能，支持符合条件的 iPhone、iPad 和 Mac 机型。用户可通过Siri调用千问，针对照片或文档内容提问，也可使用系统写作工具中的“千问创作”。如需完成商品查询、资料整理等复杂任务，可跳转至千问APP内继续处理。</p><p>&nbsp;</p><p>此前，阿里巴巴与Apple达成合作，将千问集成至Apple智能。用户可在系统设置中自行启用千问，使用已有的千问账户登录，也可选择“通过 Apple 登录”",
+      "url": "https://www.leiphone.com/category/industrynews/iNEvr2fQJ6beoTBl.html",
+      "publishedAt": "Tue, 15 Dec 2026 09:49:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "a6edf9a0682f55a886b62324d0fd2c16"
+    },
+    {
+      "title": "清华金融博士用千问APP搭建工具实测“大A祖训”，“高开不追”十年亏掉99.68%",
+      "description": "<p>近日，五位来自清华大学五道口金融学院的博士生借助千问APP搭建股市策略回测引擎“拣字”，将上百条“大A祖训”转化为具体买卖规则，用过去十年的A股历史行情进行模拟验证。由于千问 Go已接入阿里云 AI 应用生产平台 Meoo，还支持数据库配置和部署上线。</p><p>在设定的回测条件下，仅3个单条策略账户累计收益为正，52组组合策略中36组取得正向收益，最高收益率达73.38%。团队成员马博涵表示，许多经验需要结合情况、综合使用。历史回测无法完全还原真实交易，相关结果不代表实盘表现，不构成投",
+      "url": "https://www.leiphone.com/category/industrynews/fHwArfGVnlaPqNdO.html",
+      "publishedAt": "Tue, 15 Dec 2026 09:47:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "97e52d3ab2e82d24a792e938db8a05fd"
+    },
+    {
+      "title": "Kling 4.5 Preview来了！打造视频模型理解与叙事能力新标杆",
+      "description": "<p>12月14日，可灵AI正式发布全新视频生成模型 Kling 4.5 Preview。模型支持单次最长 45 秒视频直出，从复杂提示词的理解与执行，到高速运动、大幅动作与角色表演，再到对白、音乐、音效等能力，多方面全面升级；模型同时新增「样片模式」，用户可先用480p验证创意，再升级1080p正片。据悉，模型目前已对会员优先开放体验。</p><p>近期，可灵AI持续加速迭代升级，先后推出Kling 4.0、Kling Image 4.0等模型。据悉，Kling 4.5正式版也将于后续正式推出",
+      "url": "https://www.leiphone.com/category/industrynews/tAIDTrGr4aJLafmq.html",
+      "publishedAt": "Tue, 15 Dec 2026 09:08:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "b2e0e899e19f778154e286b6a7730da5"
+    },
+    {
+      "title": "US Satellite Firm Denies China Military Link After Taiwan Claims",
+      "description": "A US-based provider of satellite navigation technology said it had no links to China’s military after Taiwan warned its residents against installing its equipment, highlighting rising national security concerns around geospatial data in tensions betw",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-satellite-navigation-firm-china-military-link-taiwan-claims-geospatial-security",
+      "publishedAt": "Tue, 15 Dec 2026 05:53:46 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "40ee2961ac851fb7b819b2eee96e3fff"
+    },
+    {
+      "title": "迎广推出 M-ATX 机箱 W21：全景设计，中部内凹结构结合光效与通风",
+      "description": "<p>IT之家 12 月 15 日消息，迎广 (InWin) 今日正式发布了机箱新品 W21。这一型号拥有 5 条扩展槽，兼容 Micro-ATX 和 Mini-ITX 主板，采用上下分舱的整体布局。</p><p>迎广表示，W21 <strong>延续了 W 系列以视觉展示与高效能配置为核心的设计理念</strong>。其采用环绕式拼接玻璃设计；侧边下方加入 Airflow Light Contour 设计，内凹式侧边轮廓融合 ARGB 光效与专属通风。</p><p style=\"text-al",
+      "url": "https://www.ithome.com/1/041/993.htm",
+      "publishedAt": "Tue, 15 Dec 2026 05:52:07 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "a18fcad6dc869b65cfe815416629e52e"
+    },
+    {
+      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "description": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "publishedAt": "Tue, 15 Dec 2026 05:37:05 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "36ad8797ef73cacee548e169d916f5c8"
+    },
+    {
+      "title": "曝英伟达罕见允许亚马逊采购 AI 芯片推迟一年付款，允许 Meta 公司推迟 90 天付款",
+      "description": "<p>IT之家 12 月 15 日消息，据英国《金融时报》今日报道，英伟达告知亚马逊，其芯片采购的付款可推迟长达一年，涉及金额高达数百亿美元。</p><p>报道称，<strong>英伟达向亚马逊提供了最长 12 个月的芯片付款延期窗口</strong>。亚马逊现在即可接收硬件，并且推迟支付款项。</p><p>该报道并未说明涵盖哪些芯片或涉及多少资金，也没有提到两家公司的回应。</p><p>亚马逊计划到 2028 年再部署 200 万张英伟达 GPU，这一承诺在今年 12 月初得到了重申。</p>",
+      "url": "https://www.ithome.com/1/041/988.htm",
+      "publishedAt": "Tue, 15 Dec 2026 05:24:52 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "8f329b4c47306ecff7b283711f83d999"
+    },
+    {
+      "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+      "description": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
+      "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+      "publishedAt": "Tue, 15 Dec 2026 05:03:54 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "cddd0d2ed24ed10b0ffda697b5aac721"
+    },
+    {
+      "title": "腾讯 WorkBuddy 接入近 50 款 AI 创作工具，号称一个工作台走完创作全链路",
+      "description": "<p>IT之家 12 月 15 日消息，今天（15 日）午间，腾讯 WorkBuddy 官方宣布：截至目前，近 50 家头部 AI 创作工具已通过「Buddy 应用」上线 WorkBuddy，覆盖漫剧、短视频、有声播客、音乐等近 20 个内容品类。</p><p>具体来看，平台包括 Flova、LibTV、开拍、阅文短视频助手、美图设计室、Nova AI、OiiOii、TapNow、WorkRally、喜马拉雅音剪 AI 等。</p><p style=\"text-align: center;\"><",
+      "url": "https://www.ithome.com/1/041/982.htm",
+      "publishedAt": "Tue, 15 Dec 2026 04:59:23 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "dc24ec43efe8a36cdb8799e36da90e0c"
+    },
+    {
+      "title": "Cloudflare 发布 Clef 2 决策模型：基于 Qwen4，典型请求响应时间 100ms",
+      "description": "<p>IT之家 12 月 15 日消息，Cloudflare 当地时间本月 11 日发布了决策模型 Clef 2。这一模型基于 Qwen4 构建，<strong>分类、推理、工具调用能力显著提升</strong>，同时定价保持一致。该模型的权重以 Apache 2.0 许可证开放。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles",
+      "url": "https://www.ithome.com/1/041/981.htm",
+      "publishedAt": "Tue, 15 Dec 2026 04:53:32 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "7b3f63dd308bddaf9c43573ebc2f86fb"
+    },
+    {
+      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+      "description": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
+      "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+      "publishedAt": "Tue, 15 Dec 2026 04:43:03 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "8e8a6de31174ea2788681736fae89389"
+    },
+    {
+      "title": "加拿大推出免费国民 AI“通识课”，帮助民众理解和使用人工智能",
+      "description": "<p>IT之家 12 月 15 日消息，加拿大政府当地时间 14 日宣布推出共计 6 章的<strong>英法双语免费国民 AI“通识课”</strong>，旨在帮助民众理解和使用人工智能。</p><p>IT之家了解到，这项课程是加拿大国家人工智能素养计划的一部分。该计划由加拿大政府与阿尔伯塔机器智能研究所 (Amii) 共同启动，得到了 1,300 万加元<span class=\"exch-money-value\">（IT之家注：现汇率约合 6,046.7 万元人民币）</span>的联邦资金",
+      "url": "https://www.ithome.com/1/041/978.htm",
+      "publishedAt": "Tue, 15 Dec 2026 04:36:24 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "4fe675e3514b3906bbf424c8f95fde80"
+    },
+    {
+      "title": "探索用钻石攻克 AI 芯片散热难题，初创公司 Kara 完成 820 万美元种子轮融资",
+      "description": "<p>IT之家 12 月 15 日消息，钻石的导热能力约为铜的五倍，是地球上<strong>导热性能最出色</strong>的材料之一。但高昂的成本和苛刻的制造工艺，使钻石始终难以稳定生产出符合要求的产品，因而一直不具备在数据中心大规模应用的现实条件。</p><p>当地时间 14 日，据外媒 TechCrunch 报道，Y Combinator 孵化的初创公司 Kara 正试图打破这一局面。</p><p>Kara 完成了 820 万美元<span class=\"exch-money-value ",
+      "url": "https://www.ithome.com/1/041/977.htm",
+      "publishedAt": "Tue, 15 Dec 2026 04:30:26 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "b5d346a652cd8f2f96588ebff0be9fd3"
+    },
+    {
+      "title": "联想 AI 主机 P7 明日正式首发：此芯 P1 SoC + 后摩 M50 dNPU",
+      "description": "<p>IT之家 12 月 15 日消息，联想 (Lenovo) 现已宣布，<strong>联想 AI 主机 P7 将于 12 月 16 日在联想官网首发上市</strong>。该迷你主机产品的技术预览版此前已有过销售。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/9dc83947-1286-4744-84bb",
+      "url": "https://www.ithome.com/1/041/973.htm",
+      "publishedAt": "Tue, 15 Dec 2026 04:01:07 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "b44b21d494fadb9ee74ad5d076618d4e"
+    },
+    {
+      "title": "OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO",
+      "description": "OpenAI has begun tapping Chinese advertising firms in an effort to boost revenue ahead of a closely watched stock market debut next year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+      "publishedAt": "Tue, 15 Dec 2026 04:00:03 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "400887dcaddff0600bf9e88f98da50f2"
+    },
+    {
+      "title": "台积电放豪言：目标 2029 年实现最高 830 倍 AI 内存带宽跃升，采用 3D 堆叠 SRAM",
+      "description": "<p>IT之家 12 月 15 日消息，据 Tom's Hardware 昨日（12 月 14 日）报道，在近期举行的欧洲 OIP 生态系统研讨会上，台积电透露，<strong>预计 2024 年至 2029 年间，每颗系统封装（SiP）的 HBM 总带宽将增长 34 倍</strong>。</p><p>与此同时，该公司的 3D 集成技术有望带来更为显著的提升：<strong>3D 堆叠 DRAM 将实现 115 倍的提升，而 3D 堆叠 SRAM 则将实现高达 830 倍的提升</strong",
+      "url": "https://www.ithome.com/1/041/970.htm",
+      "publishedAt": "Tue, 15 Dec 2026 03:52:42 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "d251951a98f993be1ac039010324f6b8"
+    },
+    {
+      "title": "Perplexity 企业估值达 350 亿美元，2026 年营收大增 4.5 倍",
+      "description": "<p>IT之家 12 月 15 日消息，Perplexity AI 联合创始人、首席执行官 Aravind Srinivas 当地时间昨日对企业近况进行了更新，<strong>披露公司在最新一轮融资中的估值达到 350 亿美元</strong><span class=\"exch-money-value\">（IT之家注：现汇率约合 2,345.59 亿元人民币）</span>。NVIDIA（英伟达）在融资中提供了大力支持。</p><p style=\"text-align: center;\"><im",
+      "url": "https://www.ithome.com/1/041/957.htm",
+      "publishedAt": "Tue, 15 Dec 2026 03:40:18 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "f4afc897cd8afe48482812ab44042db9"
+    },
+    {
+      "title": "欧盟拟立法禁止 AI 解雇员工，要求重大雇佣决策必须由人类做出",
+      "description": "<p>IT之家 12 月 15 日消息，随着企业越来越多地采用人工智能（AI）工具来辅助做出雇佣决策，欧洲正考虑出台禁令，禁止算法在没有负责任的人工监督的情况下解雇员工。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/7/5bdf60ac-3fb6-43ca-8990-9b9876a9c5ea.png?x-bce-process=",
+      "url": "https://www.ithome.com/1/041/956.htm",
+      "publishedAt": "Tue, 15 Dec 2026 03:36:37 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "9dff9a1ed76bfcbe2b7edbdfb0786224"
+    }
+  ]
+}
