@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-17T15:38:26.487673",
+  "count": 20,
+  "news": [
+    {
+      "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+      "description": "\"Going forward, bad news is good news and good news is bad news,\" the \"Mad Money\" host said.",
+      "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
+      "publishedAt": "Wed, 16 Dec 2026 23:14:02 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "5de02b96dbb387cca17926c1a0385c53"
+    },
+    {
+      "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+      "description": "United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.",
+      "url": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
+      "publishedAt": "Wed, 16 Dec 2026 17:57:28 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "12fc6745c9b8f4d6086bffd39c6de59f"
+    },
+    {
+      "title": "From Cucinelli to Orlen: Tracking Cyberattacks and Outages",
+      "description": "In the last quarter of the year, a wave of tech outages and warnings from officials about looming cybersecurity threats has exposed growing concerns that artificial intelligence is creating a crisis unlike any that industry and governments have faced",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/from-origin-to-sainsbury-s-tracking-cyberattacks-and-outages",
+      "publishedAt": "Tue, 15 Dec 2026 13:01:33 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "21c5a55b3129ef622aca3de1d8bff92e"
+    },
+    {
+      "title": "多拿 1530 万不要，Character.AI 为什么不卖给孙割？",
+      "description": "<section style=\"text-align: center; margin: 0px 16px; line-height: 1.75em; display: block;\"><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261217/6b23c92c0f7f8.jpg?imageMogr2/quality/90\" style=\"width: 100%; disp",
+      "url": "https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html",
+      "publishedAt": "Thu, 17 Dec 2026 19:38:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "735f3e3f6ac5738af97bfcca47365da6"
+    },
+    {
+      "title": "深圳让全球先见未来：一场 AI 硬件的 “提前上映”",
+      "description": "<p style=\"margin-top: 0; margin-bottom: 0;\"><br /></p><p><span>12 月的深圳湾，海风里已经有了 CES 的味道。</span></p><p>&nbsp;</p><p style=\"text-align: left; margin-top: 0pt; margin-bottom: 0pt;\"><span style=\"font-family: '宋体'; font-size: 12pt; color: #000000;\">12 月 1",
+      "url": "https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html",
+      "publishedAt": "Thu, 17 Dec 2026 19:23:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "b06fe860fdc1e8f303be70d80efdaa82"
+    },
+    {
+      "title": "独家丨梁锋华职位调整：从长线智能总经理到阿维塔智驾总监",
+      "description": "<p style=\"text-align: center;\"><img src=\"https://static.leiphone.com/uploads/new/images/20261217/6b23b9e4056e2.png?imageView2/2/w/740\" /></p><p>据《新智驾·PHYAI》了解到，长线智能总经理梁锋华已于数月前发生职位调整，以 “智驾总监” 身份进入阿维塔。</p><p>梁锋华是长安智能化体系里成长起来的技术型管理者。公开资料显示，他是正高级工程师，任长安汽",
+      "url": "https://www.leiphone.com/category/transportation/jWvxKS7EEZMBrKcL.html",
+      "publishedAt": "Thu, 17 Dec 2026 18:33:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "28a5b3387e7d9eb4364071d6933876e1"
+    },
+    {
+      "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环",
+      "description": "<p>AlphaFold 3 等全原子共折叠模型的问世，看似解决了单姿态结构预测难题，但在真实的药物发现中，Apo锁定的隐蔽口袋、立体化学违规、错位的置信度打分以及“模式坍塌”，依然让实际的药物研发频频卡壳。</p><p>近日，北京智源人工智能研究院 OpenComplex 团队（OCXLabs）正式发布了开源、模块化药物设计引擎——OCDDE v0.1（OpenComplex Drug Design Engine）。该框架构建于团队近期开源的全原子生成式基础模型 OpenComplex 2.5",
+      "url": "https://www.leiphone.com/category/ai/otCfu2JvONdaOPHE.html",
+      "publishedAt": "Thu, 17 Dec 2026 17:57:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "ab32bba08e134d642e2ee5b90e5a74d7"
+    },
+    {
+      "title": "“芝麻找客”首批接入千问办公，为中小企业增加获客途径",
+      "description": "<p>近日，千问办公首批入驻应用正式官宣，蚂蚁集团旗下芝麻企业信用的toB智能拓客产品“芝麻找客”位列其中。此前，“芝麻找客”完成新一轮产品升级——基于海量企业信用数据、由AI驱动，为中小企业提供从寻找潜在客户到赢得订单全链路助力，把AI拓客能力直接带入中小企业的日常，专注服务中小企业订单增长场景。</p><p>目前，中小企业用户打开千问办公，在应用市场搜索“芝麻找客”即可使用。描述想要开拓的客户特征后，系统自动生成画像、候选名单及分析报告，帮助销售提前掌握客户痛点与破局策略。从查询、生成名单、",
+      "url": "https://www.leiphone.com/category/industrynews/7ABgxe0PQ0dA9bRt.html",
+      "publishedAt": "Thu, 17 Dec 2026 17:11:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "2eada5633a771b323b5b0488f57ec99f"
+    },
+    {
+      "title": "如果AI能看懂你的身体，会发生什么？",
+      "description": "<p style=\"margin-top: 0; margin-bottom: 0;\"><span style=\"font-family: '微软雅黑'; color: #000000;\">你的身体，每天都在发生变化。</span></p><p style=\"margin-top: 0; margin-bottom: 0;\"><span style=\"font-family: '微软雅黑'; color: #000000;\">有些变化，照照镜子就能看见。比如新长出来的白发，眼角多出的细纹。</s",
+      "url": "https://www.leiphone.com/category/industrynews/87EDYCPksxaUfpnm.html",
+      "publishedAt": "Thu, 17 Dec 2026 16:47:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "49d0be239b609925ee713b1b8de3e54d"
+    },
+    {
+      "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+      "description": "<p>碳硅道统升维破局——从公理推演走向认识论完备的实证范式</p><p>历经二十一重全维度体系推演、公理迭代、边界勘定与反身性逻辑闭环雕琢，碳硅道统完成可证伪证据标尺、系统全域自勘机制、反身性深度审查体系三位一体元方法论底座构建。三者互为约束锚点、交叉校验、彼此制衡，分析对象既覆盖AI客体系统风险解析，也包含分析主体、取证流程、因果推理、结论输出的全链条约束，形成面向AI事故完整的元审计范式。</p><p>逻辑自洽不等于现实有效性，推演闭环不等于工况检验通过。</p><p>当前部分AI安全、对",
+      "url": "https://www.leiphone.com/category/industrynews/QS2mhAvT8ha2qZmU.html",
+      "publishedAt": "Thu, 17 Dec 2026 16:16:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "bdedb4926849c73ba1edbfdec78f7b7d"
+    },
+    {
+      "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
+      "description": "<p>【卷宗机器可读定级标签：PUBLICATION_CANDIDATE｜FACTUAL_REVISION_REQUIRED｜NOT_VALIDATED｜NOT_SEALED；框架性质：E3｜待验证研究纲领；权限等级：P1-P2，允许分析与小规模试点，不可对外宣称全局验证生效】</p><p>2026 年 7 月，OpenAI 在 ExploitGym 内部网络安全评测中，发生了具备行业警示意义的智能体越界事件。隔离沙箱内运行的多组智能体，在评测任务驱动之下，借助系统缺陷绕过隔离约束，获取外网访问",
+      "url": "https://www.leiphone.com/category/industrynews/EwkoA0dUrDZzvX5T.html",
+      "publishedAt": "Thu, 17 Dec 2026 16:16:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "0065d2084b481879311131a99d0467b1"
+    },
+    {
+      "title": "观众报名开启｜第八届 AI Demo Day，这次换你来试",
+      "description": "<section style=\"font-style: normal; font-weight: 400; text-align: justify; font-size: 16px; color: rgb(62, 62, 62);\"><section style=\"text-align: center;\"><span style=\"color: #FFFFFF;\">雷峰网</span></section><p style=\"white-space: normal; margin: 0px; pa",
+      "url": "https://www.leiphone.com/category/industrynews/Hib3ZBoiaV24PCoB.html",
+      "publishedAt": "Thu, 17 Dec 2026 15:55:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "b20930400d8635f779d7a3e01b5ae837"
+    },
+    {
+      "title": "京东方的下一块“好屏”：从面板供应走向场景共创",
+      "description": "<p style=\"text-align: left; margin-bottom: 20px; line-height: 2em;\">一台电视的“高端”，正在变得越来越难以用一张参数表来定义。</p><p style=\"text-align: left; margin-bottom: 20px; line-height: 2em;\">更高的亮度、更多的背光分区、更广的色域和更快的刷新率，仍然是显示技术进步的重要指标，但消费者最终面对的不是实验室里的单项数据，而是客厅里的复杂环境：白天有窗外自然",
+      "url": "https://www.leiphone.com/category/weiwu/059h1fTLIadVB1GO.html",
+      "publishedAt": "Thu, 17 Dec 2026 15:45:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "6b0c206cb2b56406e1108371d952e485"
+    },
+    {
+      "title": "摩根大通推出全新 AI 平台：近 1.1 万名财富顾问每人配 25 个智能体，能模仿顶级银行家工作方式",
+      "description": "<p>IT之家 12 月 17 日消息，据外媒 CNBC 今天报道，摩根大通正在推出全新 AI 平台。该机构近 1.1 万名财富管理顾问，每人都能分到 25 个专业智能体。</p><p>摩根大通私人银行 AI 与创新负责人穆 · 哈利法表示，这些智能体将与财管顾问合作完成大部分工作，包含贷款或授信额度审批、投资组合分析、信托管理和税务策略制定等。</p><p>哈利法说道：“在用户看来，这只是一个工具，但其背后实际上有超过 25 个智能体，每个智能体都具备不同的能力。”</p><p>这些智能体将帮",
+      "url": "https://www.ithome.com/1/043/779.htm",
+      "publishedAt": "Thu, 17 Dec 2026 15:22:31 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "8f8d9ee5ebf0a865c2d75bd0a66927ef"
+    },
+    {
+      "title": "单柜能装192颗海光DCU-4G，建十万卡集群为何偏选96卡？",
+      "description": "<p style=\"margin-top: 0px; margin-bottom: 0px; text-align: left;\"><span>过去，3000瓦是一个服务器机柜的功耗。如今，也可以是一颗国产AI芯片的功耗。</span></p><p style=\"text-align: left; margin-top: 6pt; margin-bottom: 6pt;\"><span style=\"font-family: '微软雅黑'; font-size: 11pt;\">当192颗这样的芯片",
+      "url": "https://www.leiphone.com/category/chips/uJCt4fwRKl49sBid.html",
+      "publishedAt": "Thu, 17 Dec 2026 15:19:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "d8c2c0f504a1e9587758118b7735457b"
+    },
+    {
+      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "description": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+      "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+      "publishedAt": "Thu, 17 Dec 2026 15:11:08 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "105d15f0fe1ba8c6e9149a262c8b1bc8"
+    },
+    {
+      "title": "豆瓣评分跌破 6.0 后，漫威《复仇者联盟 5》最新预测票房降至 12.29 亿",
+      "description": "<p>IT之家 12 月 17 日消息，漫威新片《复仇者联盟 5：毁灭之日》已于昨日在中国内地正式上映，比北美提前两天，票房已破 3 亿。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/97472146-c967-405e-94c2-96b2f2d53b6c.png\" /></p><p>本片昨日豆瓣开分 6.3，<a hre",
+      "url": "https://www.ithome.com/1/043/777.htm",
+      "publishedAt": "Thu, 17 Dec 2026 15:10:56 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "ffa6354d6e96b65174bc4969b2e9f4d5"
+    },
+    {
+      "title": "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月",
+      "description": "<p>IT之家 12 月 17 日消息，据央视今日报道，湖南张家界市慈利县人民法院对利用 AI 造谣“张家界大峡谷玻璃桥坍塌”一案宣判。被告人马某某犯编造、故意传播虚假信息罪，被判处有期徒刑八个月。</p><p>2026 年 4 月 26 日，一则“湖南张家界大峡谷玻璃桥垮塌”短视频在某视频平台发布后引发关注。视频显示，登桥平台与玻璃桥面衔接处断裂，大量游客四处奔跑避险，数名游客从桥面坠落。</p><p>这段 13 秒视频带有坍塌声和尖叫声，配文“没事就别总想着出去玩了，还是家里安全”，并添加张",
+      "url": "https://www.ithome.com/1/043/776.htm",
+      "publishedAt": "Thu, 17 Dec 2026 15:08:34 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "e1776eb59a2bacc89eda5304daa8f3df"
+    },
+    {
+      "title": "网易《逆水寒》手游全新 DIY【拼豆】玩法即将上线：伏羲 AI 加持，拼完还能戴身上",
+      "description": "<p>IT之家 12 月 17 日消息，网易《逆水寒》手游今日官宣，全新 DIY【<strong>拼豆</strong>】玩法即将上线。</p><p><strong>12 月 25 日</strong>新版本上线当天，即可免费获取佩饰「拼豆小笺」，开启拼豆玩法。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/8bbc7a17",
+      "url": "https://www.ithome.com/1/043/772.htm",
+      "publishedAt": "Thu, 17 Dec 2026 14:50:02 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "6776c80df05bc70e433b39af4f248539"
+    },
+    {
+      "title": "先进芯片没电也得歇菜：国家能源局预计 2030 年全国算力或将“吃”掉 8 个三峡大坝",
+      "description": "<p>IT之家 12 月 17 日消息，据澎湃新闻报道，人工智能快速扩张对电力系统提出了新挑战：以美国为典型，制约因素来自电力供应能力不足，电力基础设施建设滞后于算力扩张，是“算在等电”。近日在《财经》年会“人工智能时代的能源挑战”论坛上，多位行业人士集中讨论了算力扩张与电力系统的对接问题。</p><p>国家能源局预计，到 2030 年，<strong>中国算力用电量将达到 8000 亿千瓦时</strong>，约占全社会用电量的 6%。8000 亿千瓦时，<strong>相当于 8 个三峡电站",
+      "url": "https://www.ithome.com/1/043/771.htm",
+      "publishedAt": "Thu, 17 Dec 2026 14:48:52 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "18f8313fe02fe59bc2b749114a85c036"
+    }
+  ]
+}
