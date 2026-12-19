@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-19T14:52:57.693560",
+  "count": 20,
+  "news": [
+    {
+      "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
+      "description": "<section style=\"text-align: center; margin: 0px 16px; line-height: 1.75em; display: block;\"><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261217/6b240618088b9.jpg?imageMogr2/quality/90\" style=\"width: 100%; disp",
+      "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+      "publishedAt": "Thu, 17 Dec 2026 23:57:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "b7f3450687092443a1ba67eea217baa9"
+    },
+    {
+      "title": "AI Rally Accelerates as Chip Stocks Stage Historic Comeback",
+      "description": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Yardeni Research President & Chief Investment Strategist Ed Yardeni, Northwestern Mutua",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video",
+      "publishedAt": "Thu, 17 Dec 2026 22:52:34 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "753f94464bf07fc09c85626153152b97"
+    },
+    {
+      "title": "多拿 1530 万不要，Character.AI 为什么不卖给孙割？",
+      "description": "<section style=\"text-align: center; margin: 0px 16px; line-height: 1.75em; display: block;\"><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261217/6b23c92c0f7f8.jpg?imageMogr2/quality/90\" style=\"width: 100%; disp",
+      "url": "https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html",
+      "publishedAt": "Thu, 17 Dec 2026 19:38:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "735f3e3f6ac5738af97bfcca47365da6"
+    },
+    {
+      "title": "深圳让全球先见未来：一场 AI 硬件的 “提前上映”",
+      "description": "<p style=\"margin-top: 0; margin-bottom: 0;\"><br /></p><p><span>12 月的深圳湾，海风里已经有了 CES 的味道。</span></p><p>&nbsp;</p><p style=\"text-align: left; margin-top: 0pt; margin-bottom: 0pt;\"><span style=\"font-family: '宋体'; font-size: 12pt; color: #000000;\">12 月 1",
+      "url": "https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html",
+      "publishedAt": "Thu, 17 Dec 2026 19:23:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "b06fe860fdc1e8f303be70d80efdaa82"
+    },
+    {
+      "title": "独家丨梁锋华职位调整：从长线智能总经理到阿维塔智驾总监",
+      "description": "<p style=\"text-align: center;\"><img src=\"https://static.leiphone.com/uploads/new/images/20261217/6b23b9e4056e2.png?imageView2/2/w/740\" /></p><p>据《新智驾·PHYAI》了解到，长线智能总经理梁锋华已于数月前发生职位调整，以 “智驾总监” 身份进入阿维塔。</p><p>梁锋华是长安智能化体系里成长起来的技术型管理者。公开资料显示，他是正高级工程师，任长安汽",
+      "url": "https://www.leiphone.com/category/transportation/jWvxKS7EEZMBrKcL.html",
+      "publishedAt": "Thu, 17 Dec 2026 18:33:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "28a5b3387e7d9eb4364071d6933876e1"
+    },
+    {
+      "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环",
+      "description": "<p>AlphaFold 3 等全原子共折叠模型的问世，看似解决了单姿态结构预测难题，但在真实的药物发现中，Apo锁定的隐蔽口袋、立体化学违规、错位的置信度打分以及“模式坍塌”，依然让实际的药物研发频频卡壳。</p><p>近日，北京智源人工智能研究院 OpenComplex 团队（OCXLabs）正式发布了开源、模块化药物设计引擎——OCDDE v0.1（OpenComplex Drug Design Engine）。该框架构建于团队近期开源的全原子生成式基础模型 OpenComplex 2.5",
+      "url": "https://www.leiphone.com/category/ai/otCfu2JvONdaOPHE.html",
+      "publishedAt": "Thu, 17 Dec 2026 17:57:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "ab32bba08e134d642e2ee5b90e5a74d7"
+    },
+    {
+      "title": "“芝麻找客”首批接入千问办公，为中小企业增加获客途径",
+      "description": "<p>近日，千问办公首批入驻应用正式官宣，蚂蚁集团旗下芝麻企业信用的toB智能拓客产品“芝麻找客”位列其中。此前，“芝麻找客”完成新一轮产品升级——基于海量企业信用数据、由AI驱动，为中小企业提供从寻找潜在客户到赢得订单全链路助力，把AI拓客能力直接带入中小企业的日常，专注服务中小企业订单增长场景。</p><p>目前，中小企业用户打开千问办公，在应用市场搜索“芝麻找客”即可使用。描述想要开拓的客户特征后，系统自动生成画像、候选名单及分析报告，帮助销售提前掌握客户痛点与破局策略。从查询、生成名单、",
+      "url": "https://www.leiphone.com/category/industrynews/7ABgxe0PQ0dA9bRt.html",
+      "publishedAt": "Thu, 17 Dec 2026 17:11:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "2eada5633a771b323b5b0488f57ec99f"
+    },
+    {
+      "title": "如果AI能看懂你的身体，会发生什么？",
+      "description": "<p style=\"margin-top: 0; margin-bottom: 0;\"><span style=\"font-family: '微软雅黑'; color: #000000;\">你的身体，每天都在发生变化。</span></p><p style=\"margin-top: 0; margin-bottom: 0;\"><span style=\"font-family: '微软雅黑'; color: #000000;\">有些变化，照照镜子就能看见。比如新长出来的白发，眼角多出的细纹。</s",
+      "url": "https://www.leiphone.com/category/industrynews/87EDYCPksxaUfpnm.html",
+      "publishedAt": "Thu, 17 Dec 2026 16:47:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "49d0be239b609925ee713b1b8de3e54d"
+    },
+    {
+      "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+      "description": "<p>碳硅道统升维破局——从公理推演走向认识论完备的实证范式</p><p>历经二十一重全维度体系推演、公理迭代、边界勘定与反身性逻辑闭环雕琢，碳硅道统完成可证伪证据标尺、系统全域自勘机制、反身性深度审查体系三位一体元方法论底座构建。三者互为约束锚点、交叉校验、彼此制衡，分析对象既覆盖AI客体系统风险解析，也包含分析主体、取证流程、因果推理、结论输出的全链条约束，形成面向AI事故完整的元审计范式。</p><p>逻辑自洽不等于现实有效性，推演闭环不等于工况检验通过。</p><p>当前部分AI安全、对",
+      "url": "https://www.leiphone.com/category/industrynews/QS2mhAvT8ha2qZmU.html",
+      "publishedAt": "Thu, 17 Dec 2026 16:16:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "bdedb4926849c73ba1edbfdec78f7b7d"
+    },
+    {
+      "title": "地平线CEO余凯：边缘计算是自动驾驶的技术基石",
+      "description": "作者：权小星\n　　随着人工智能行业的发展，以及应用场景的铺开，人工智能在加速融入到人们的生活、生产流程，而且随着人工智能产品的更新换代、智能计算场景的多样化，在对于人工智能硬件、算法及芯片的要求提高的同时，人工智能的主要攻坚方向也从云端向边缘侧迁移。\n　　可....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ifxeuwwr7419616.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 05:54:17 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "df920d5587ccf451e91b844caef3eaaa"
+    },
+    {
+      "title": "赚了10亿美金，陌陌却不是阿里投资的成功案例？",
+      "description": "原标题：赚了10亿美金，陌陌却不是阿里的成功案例？| 前操盘手回忆（五）\n　　虎嗅注：本文是《阿里投资：一个昔日操盘者的回忆和思考》的第五篇。在前面的章节里，张鸿平讲述了阿里投天宇朗通、投陌陌、投快的的故事。一个急需解答的问题或许是，作为产业资本，到底该如何衡....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6656954.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 04:38:57 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "577c855f6a4126a63ce896b54b1797f8"
+    },
+    {
+      "title": "解密阿里合伙人 “接班人”创新样本",
+      "description": "作者：李立\n　　刚在杭州落幕的阿里巴巴2018全球投资者大会，是阿里巴巴宣布“传承计划”之后的第一次投资者大会。作为阿里巴巴传承计划的重要基石，阿里独特的合伙人制度成为投资人和外界关注的焦点。\n　　表面上看，传承计划的直接体现是创始人马云交棒现任CEO 张勇，背后则....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6563740.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 03:42:46 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "fa033c8285014b7d9cad074a9c14c818"
+    },
+    {
+      "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+      "description": "<p>12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。</p><p><img src=\"https://static",
+      "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+      "publishedAt": "Sat, 19 Dec 2026 14:45:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "4ef3524303463514e7571fa676dde059"
+    },
+    {
+      "title": "地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭",
+      "description": "<p>2026年12月18日，第二届地平线技术生态大会（Horizon Together 2026）在深圳盛大开幕。大会上，地平线创始人兼CEO余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云T9L将成为全球首款量产搭载地平线星空Starry™6P舱驾融合芯片与咖咖虾KKClaw™整车智能体操作系统的车型，双方携手打造“中国首款整车智能体SUV”。</p><p>继2026年4月现款风云T9L搭载地平线征程6P与HSD全场景辅助驾驶方案正式上市后，此次官宣标志着双方合作从辅助驾驶进一步拓展",
+      "url": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html",
+      "publishedAt": "Sat, 19 Dec 2026 14:37:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "b6272a992ebcc44322b3b613b5d78182"
+    },
+    {
+      "title": "联想百应 AI 主机 D50 发布：AMD R5 3500U、16+500GB 存储，2999 元",
+      "description": "<p>IT之家 12 月 19 日消息，联想百应 AI 主机 D50 已上架京东开启预约，售价显示为 2999 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/haDZ3Fa\" target=\"_blank\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/604171",
+      "url": "https://www.ithome.com/1/044/610.htm",
+      "publishedAt": "Sat, 19 Dec 2026 14:21:58 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "8fb9d2d8510f341fc8b0edea1ce6b556"
+    },
+    {
+      "title": "网易云音乐鸿蒙版送福利：可畅听会员歌曲 30 天，黑胶 VIP 可升级 SVIP",
+      "description": "<p>IT之家 12 月 19 日消息，网易云音乐面向鸿蒙端全体用户推出年终福利，非会员可畅听会员歌曲 <strong>30 天</strong>，活动持续至 12 月 31 日。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/5bbd5deb-12bf-4902-928e-a5cc34e199a3.png\" ",
+      "url": "https://www.ithome.com/1/044/609.htm",
+      "publishedAt": "Sat, 19 Dec 2026 14:20:22 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "f1d3ef8747f3e9103d6869e963731b64"
+    },
+    {
+      "title": "179 元利民 M16 BLACK 机箱发售：270° 海景房无立柱设计",
+      "description": "<p>IT之家 12 月 19 日消息，利民 M16 BLACK 高透无立柱中塔海景房机箱已于京东开售，定价为 199 元，首发 179 元。</p><p>这款中塔机箱支持 M-ATX 与 Mini-ITX 规格主板，内部空间兼容 180mm 高度 CPU 风冷散热器、380mm 长度显卡以及 160mm 长度 ATX 规格电源。</p><p style=\"text-align: center;\"><img alt=\"产品主视觉图\" src=\"https://img.ithome.com/new",
+      "url": "https://www.ithome.com/1/044/608.htm",
+      "publishedAt": "Sat, 19 Dec 2026 13:59:26 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "731258eaeeff17dd253ea94d9e049f86"
+    },
+    {
+      "title": "科大讯飞推出 AI 鼠标 AM60：磁吸录音 + 数字激光演示器，到手 657 元",
+      "description": "<p>IT之家 12 月 19 日消息，科大讯飞推出录音鼠标 AM60，定价为 697 元，现已开始预售，<strong>预售到手价 657 元</strong>。</p><p>这款鼠标厚 12.5mm，重约 59g，采用环形镂空设计；该产品定位“一机三用”，将 AI 鼠标、数字激光演示器与 AI 录音笔整合为一体，面向移动办公、会议记录与汇报演示场景。</p><p style=\"text-align: center;\"><img alt=\"讯飞 AI 鼠标 AM60 外观展示\" src=\"ht",
+      "url": "https://www.ithome.com/1/044/606.htm",
+      "publishedAt": "Sat, 19 Dec 2026 13:44:11 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "2e9a729a9f30d4093220154c665d37e4"
+    },
+    {
+      "title": "Trump’s Asia Policy Raises Risks for US Allies",
+      "description": "Bloomberg’s Jeff Mason and Adam Farrar join Bloomberg This Weekend to discuss President Donald Trump’s suggestion that he could withdraw US troops from South Korea and how his remarks on Taiwan’s semiconductor industry raise questions about US foreig",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video",
+      "publishedAt": "Sat, 19 Dec 2026 13:12:02 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "8eb5e6993a0631c59df2870173955997"
+    },
+    {
+      "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+      "description": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
+      "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
+      "publishedAt": "Sat, 19 Dec 2026 13:00:01 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "e8597fc04b98d214c9f41b8465673de8"
+    }
+  ]
+}
