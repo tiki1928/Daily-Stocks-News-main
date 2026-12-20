@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-20T15:04:01.773385",
+  "count": 20,
+  "news": [
+    {
+      "title": "地平线CEO余凯：边缘计算是自动驾驶的技术基石",
+      "description": "作者：权小星\n　　随着人工智能行业的发展，以及应用场景的铺开，人工智能在加速融入到人们的生活、生产流程，而且随着人工智能产品的更新换代、智能计算场景的多样化，在对于人工智能硬件、算法及芯片的要求提高的同时，人工智能的主要攻坚方向也从云端向边缘侧迁移。\n　　可....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ifxeuwwr7419616.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 05:54:17 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "df920d5587ccf451e91b844caef3eaaa"
+    },
+    {
+      "title": "赚了10亿美金，陌陌却不是阿里投资的成功案例？",
+      "description": "原标题：赚了10亿美金，陌陌却不是阿里的成功案例？| 前操盘手回忆（五）\n　　虎嗅注：本文是《阿里投资：一个昔日操盘者的回忆和思考》的第五篇。在前面的章节里，张鸿平讲述了阿里投天宇朗通、投陌陌、投快的的故事。一个急需解答的问题或许是，作为产业资本，到底该如何衡....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6656954.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 04:38:57 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "577c855f6a4126a63ce896b54b1797f8"
+    },
+    {
+      "title": "解密阿里合伙人 “接班人”创新样本",
+      "description": "作者：李立\n　　刚在杭州落幕的阿里巴巴2018全球投资者大会，是阿里巴巴宣布“传承计划”之后的第一次投资者大会。作为阿里巴巴传承计划的重要基石，阿里独特的合伙人制度成为投资人和外界关注的焦点。\n　　表面上看，传承计划的直接体现是创始人马云交棒现任CEO 张勇，背后则....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6563740.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 03:42:46 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "fa033c8285014b7d9cad074a9c14c818"
+    },
+    {
+      "title": "对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人",
+      "description": "<p style=\"text-align: center;\"><img src=\"https://static.leiphone.com/uploads/new/images/20261220/6b27bc9aea7f3.jpg?imageView2/2/w/740\" /></p><p>十年前，人们想把方向盘交给机器；今天，人们想把家务也交给机器。两种愿望背后，有一个相通的难题：如何让模型在物理世界中不断学习。</p><p>模型从数据中学习，但真实世界的经验并不会自动成为训练数据。从数据采集到模",
+      "url": "https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html",
+      "publishedAt": "Sun, 20 Dec 2026 19:38:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "7e2a0711b11f04ea02d8ffa3fa9ed3d2"
+    },
+    {
+      "title": "北京市首个人工智能安全产业园在朝阳开园",
+      "description": "<p>12月20日，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园，在电子城国际电子总部正式开园。</p><p>园区由中关村朝阳园管委会（朝阳区科信局）指导，定位为“人工智能安全产业创新策源地与特色集聚区”。360集团作为园区链主企业，提供技术支持，带动上下游企业集聚；电子城高科负责园区空间运营和企业服务。</p><p>北京市人民政府副秘书长舒毕磊，北京市经济和信息化局局长姜广智，朝阳区委书记吴小杰，北京电控党委副书记、总经理李前，朝阳区委常委、统战部部长韩雪，朝阳区副区长娄毅",
+      "url": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html",
+      "publishedAt": "Sun, 20 Dec 2026 19:12:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "9a313680751d49ea4619e5ae2181f8d2"
+    },
+    {
+      "title": "博世陈大宇：全球视眼，将中国智驾带向更广阔的市场",
+      "description": "<p><img src=\"https://static.leiphone.com/uploads/new/images/20261220/6b2783d9649c7.png?imageMogr2/quality/90\" /></p><p>陈大宇：各位来宾各位合作伙伴，大家好，非常高兴来到地平线的技术生态大会，我简单做一个自我介绍，我叫陈大宇，来自博世智能驾控中国区，负责智驾业务。</p><p>听了上午嘉宾们的很多讨论，我有一个感想：有些话题，尤其是今年发生的、关于整车出海的话题，让我印象特别深刻",
+      "url": "https://www.leiphone.com/category/transportation/tFLzc2amSPA7oExU.html",
+      "publishedAt": "Sun, 20 Dec 2026 15:30:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "619c2db1fc23c9316266ee4370bfe4f4"
+    },
+    {
+      "title": "地平线余凯：闭幕致辞",
+      "description": "<p><img src=\"https://static.leiphone.com/uploads/new/images/20261220/6b277bd2bef3b.jpg?imageMogr2/quality/90\" /></p><p>感谢大家来参加生态大会。</p><p>这两天正值岁末，我们前前后后一共有 50 多位嘉宾在这里为大家分享，内容覆盖了自动驾驶、软件、硬件、本体，也包括上游的供应链，比如说台积电的罗总。整个内容我认为是干货满满的，所以非常感谢各位朋友、各位嘉宾的真知灼见和真诚分享",
+      "url": "https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html",
+      "publishedAt": "Sun, 20 Dec 2026 14:56:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "b854306452749012a465262f1a20e180"
+    },
+    {
+      "title": "共议整车智能下一程，探索物理AI新领域，第二届地平线技术生态大会成功举办",
+      "description": "<p>潮涌湾区，擘画新征程；聚力同行，携手共远征。12月18‑19日，第二届地平线技术生态大会于深圳前海国际会议中心举行，大会设置了千人主论坛，涵盖智能汽车、具身智能等多个领域，并同步开设智驾开发者专场。来自全球汽车、机器人、科技产业链的千余位产业决策者齐聚大会现场，围绕物理AI浪潮之下的产业新增长、汽车到机器人的技术跃迁、中国智能产业的全球化新征程展开思想碰撞，集中呈现了智电时代下，软硬协同的技术成果与生态共创的量产实践。</p><p><img src=\"https://static.leip",
+      "url": "https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html",
+      "publishedAt": "Sun, 20 Dec 2026 14:53:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "5027ac2a6194145e2401948eecfbd35a"
+    },
+    {
+      "title": "圆桌论坛：链接全球生态，激活智能驾驶出海新动能",
+      "description": "<p><img src=\"https://static.leiphone.com/uploads/new/images/20261220/6b27790fba882.png?imageMogr2/quality/90\" /></p><p>主持人：今天的第2场圆桌，我们聊的话题是全球化。其实今天好多嘉宾已经聊到这个话题了。的的确确，随着中国智能驾驶行业不断积累技术和量产经验，越来越多的中国智驾产品已经走上了国际舞台。接下来我们就展开讨论一下全球化这个话题。第2场圆桌的主题是“链接全球生态，激活智能",
+      "url": "https://www.leiphone.com/category/transportation/XipkjPWiRCpDOG4B.html",
+      "publishedAt": "Sun, 20 Dec 2026 14:46:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "ca1274a8126eda33004c91c9b236fcac"
+    },
+    {
+      "title": "台积电罗镇球：先进工艺助力AI时代智能汽车新征程",
+      "description": "<p><img src=\"https://static.leiphone.com/uploads/new/images/20261220/6b27776d32600.jpg?imageMogr2/quality/90\" /></p><p><img src=\"https://static.leiphone.com/uploads/new/images/20261220/6b27776d55d20.jpg?imageMogr2/quality/90\" /></p><p><strong>罗镇球：</s",
+      "url": "https://www.leiphone.com/category/transportation/Z12jJXY7K2c1V6FY.html",
+      "publishedAt": "Sun, 20 Dec 2026 14:38:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "be61868a7a52937a7f645cb7b19cd61d"
+    },
+    {
+      "title": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”",
+      "description": "<p>IT之家 12 月 20 日消息，据新华社报道，12 月 19 日在 2026 北京人形全球生态伙伴大会上，北京人形机器人创新中心有限公司 CTO 唐剑介绍，北京人形中试验证平台已实现“机器人造机器人”。</p><p>据悉，该平台在国内率先落地“机器人智造机器人”产线，完成头部轴承压装、芯片安装、航插头装配等 <strong>7 项核心工艺</strong>的自主精密作业。</p><p style=\"text-align: center;\"><img class=\"nowebp no-al",
+      "url": "https://www.ithome.com/1/044/835.htm",
+      "publishedAt": "Sun, 20 Dec 2026 14:24:29 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "0269932c71e7ace0daa4001982a66040"
+    },
+    {
+      "title": "蔚来李斌：芯片涨了好几倍，还得感谢人家愿意供货",
+      "description": "<p>IT之家 12 月 20 日消息，据第一财经报道，在 2026 NIO DAY 后的媒体沟通会上，蔚来创始人、董事长、CEO 李斌表示，<strong>芯片（价格）涨了好几倍，我们还得感谢人家愿意供货</strong>。</p><p>李斌表示，汽车供应链近几年实现了较大增长，但内部呈现明显分化。</p><p>他谈到，电池、芯片等与智能电动汽车发展趋势相关的“强势供应链”信息化程度较高，盈利表现突出；<strong>其中电池厂赚钱不少，芯片价格数倍上涨，车企还需感谢供应商供货</strong",
+      "url": "https://www.ithome.com/1/044/829.htm",
+      "publishedAt": "Sun, 20 Dec 2026 13:34:28 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "f7717f80644fdac30bedae493485450a"
+    },
+    {
+      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+      "description": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+      "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+      "publishedAt": "Sun, 20 Dec 2026 13:26:34 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "25b32ddb12f07bbb7b515d05b14b01dd"
+    },
+    {
+      "title": "消息称 LG 电子击败博通获得 Meta 视频编码转码 ASIC 芯片设计订单",
+      "description": "<p>IT之家 12 月 20 日消息，《韩国经济日报》当地时间今日报道称，<strong>LG 电子正为 Meta 开发一款用于社交媒体 Instagram 视频编码和转码的 ASIC 芯片</strong>。</p><p>该芯片由 LG 电子的 SoC 中心负责设计。这一团队也负责企业内部家电和电视半导体和芯片组设计，在低功耗和视频处理上积累了丰富经验。<strong>Meta 委托的这款芯片预计 2027 年下半年完成开发</strong>。</p><p style=\"text-align",
+      "url": "https://www.ithome.com/1/044/828.htm",
+      "publishedAt": "Sun, 20 Dec 2026 13:24:50 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "6218ce46caa82d025d60ec959547fbe2"
+    },
+    {
+      "title": "《复仇者联盟 5》北美首日票房 1.8 亿美元创纪录，超越《蜘蛛侠：崭新之日》",
+      "description": "<p>IT之家 12 月 20 日消息，据 The Hollywood Reporter 当地时间 12 月 19 日报道，漫威影业《复仇者联盟 5》（Avengers: Doomsday）12 月 18 日在北美 4,020 家影院开画，首日票房约 <strong>1.8 亿美元</strong><span class=\"exch-money-value\">（IT之家注：现汇率约合 12.08 亿元人民币）</span>，刷新北美影史首日票房纪录。</p><p>据 TheWrap 口径，该 1",
+      "url": "https://www.ithome.com/1/044/827.htm",
+      "publishedAt": "Sun, 20 Dec 2026 13:23:57 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "73a6d8ad9fea76c605088de4b785bb8b"
+    },
+    {
+      "title": "《生化奇兵》重制版游戏愿望单突破 100 万，2028 年初发售",
+      "description": "<p>IT之家 12 月 20 日消息，发行商 2K Games 前天宣布，《生化奇兵》重制版自 TGA 2026 亮相以来，<strong>愿望单数量已突破 100 万</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/42fd2a31-c12e-4166-a0ff-e8f8563fc14b.",
+      "url": "https://www.ithome.com/1/044/826.htm",
+      "publishedAt": "Sun, 20 Dec 2026 13:23:50 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "ad24370a329abc4d92dad994bb3c1291"
+    },
+    {
+      "title": "华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人",
+      "description": "<p>IT之家 12 月 20 日消息，据台媒《经济日报》今天报道，华硕董事长施崇棠表示，虽然 PC 市场面临下行期，但华硕仍将以创新与扩张两大策略应对，物理 AI 将是下一波重要发展，<strong>华硕也将推出人形机器人</strong>。</p><p>IT之家从原报道获悉，施崇棠称华硕将推出 AI 智能体 PC，并持续扩大 ROG 电竞品牌。在商用 PC 方面，公司近期推出多项创新工具，作为提升市场竞争力的工具。</p><p>同时，华硕将针对不同使用者、芯片平台持续扩展布局，包括英特尔、A",
+      "url": "https://www.ithome.com/1/044/824.htm",
+      "publishedAt": "Sun, 20 Dec 2026 13:12:51 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "765db6616d9ea7ae3c6abed4cf0a7dae"
+    },
+    {
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "description": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "publishedAt": "Sun, 20 Dec 2026 13:08:38 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "88d67893833b442ca3d8b01c1678c9be"
+    },
+    {
+      "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
+      "description": "<section style=\"text-align: center; margin: 0px 16px; line-height: 1.75em; display: block;\"><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261220/6b275d3bc16d3.jpg?imageMogr2/quality/90\" style=\"width: 100%; disp",
+      "url": "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html",
+      "publishedAt": "Sun, 20 Dec 2026 13:01:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "7c33de65f583cb75b093724362a6b731"
+    },
+    {
+      "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
+      "description": "As AI toys face bans over privacy and safety issues, childhood development experts raise another red flag: how the products could replace human interaction.",
+      "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
+      "publishedAt": "Sun, 20 Dec 2026 13:00:01 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "e23400b3aeeac2fd206f05152e9aca9f"
+    }
+  ]
+}
