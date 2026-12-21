@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-21T18:39:34.692801",
+  "count": 20,
+  "news": [
+    {
+      "title": "地平线CEO余凯：边缘计算是自动驾驶的技术基石",
+      "description": "作者：权小星\n　　随着人工智能行业的发展，以及应用场景的铺开，人工智能在加速融入到人们的生活、生产流程，而且随着人工智能产品的更新换代、智能计算场景的多样化，在对于人工智能硬件、算法及芯片的要求提高的同时，人工智能的主要攻坚方向也从云端向边缘侧迁移。\n　　可....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ifxeuwwr7419616.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 05:54:17 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "df920d5587ccf451e91b844caef3eaaa"
+    },
+    {
+      "title": "赚了10亿美金，陌陌却不是阿里投资的成功案例？",
+      "description": "原标题：赚了10亿美金，陌陌却不是阿里的成功案例？| 前操盘手回忆（五）\n　　虎嗅注：本文是《阿里投资：一个昔日操盘者的回忆和思考》的第五篇。在前面的章节里，张鸿平讲述了阿里投天宇朗通、投陌陌、投快的的故事。一个急需解答的问题或许是，作为产业资本，到底该如何衡....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6656954.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 04:38:57 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "577c855f6a4126a63ce896b54b1797f8"
+    },
+    {
+      "title": "解密阿里合伙人 “接班人”创新样本",
+      "description": "作者：李立\n　　刚在杭州落幕的阿里巴巴2018全球投资者大会，是阿里巴巴宣布“传承计划”之后的第一次投资者大会。作为阿里巴巴传承计划的重要基石，阿里独特的合伙人制度成为投资人和外界关注的焦点。\n　　表面上看，传承计划的直接体现是创始人马云交棒现任CEO 张勇，背后则....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6563740.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 03:42:46 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "fa033c8285014b7d9cad074a9c14c818"
+    },
+    {
+      "title": "SpaceX aborts Starship test flight due to fuel leak",
+      "description": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "publishedAt": "Sun, 20 Dec 2026 22:39:30 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "0f1ea68e1117ca091c6864eeb974ffe6"
+    },
+    {
+      "title": "Annual defense bill fails for first time in over six decades",
+      "description": "Senators voted 56-42 on advancing the National Defense Authorization Act, falling short of the 60-vote majority needed to overcome the filibuster.",
+      "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
+      "publishedAt": "Sun, 20 Dec 2026 20:07:09 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "78392b73ecdbc74a0be09b7ee4ed13f9"
+    },
+    {
+      "title": "对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人",
+      "description": "<p style=\"text-align: center;\"><img src=\"https://static.leiphone.com/uploads/new/images/20261220/6b27bc9aea7f3.jpg?imageView2/2/w/740\" /></p><p>十年前，人们想把方向盘交给机器；今天，人们想把家务也交给机器。两种愿望背后，有一个相通的难题：如何让模型在物理世界中不断学习。</p><p>模型从数据中学习，但真实世界的经验并不会自动成为训练数据。从数据采集到模",
+      "url": "https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html",
+      "publishedAt": "Sun, 20 Dec 2026 19:38:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "7e2a0711b11f04ea02d8ffa3fa9ed3d2"
+    },
+    {
+      "title": "北京市首个人工智能安全产业园在朝阳开园",
+      "description": "<p>12月20日，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园，在电子城国际电子总部正式开园。</p><p>园区由中关村朝阳园管委会（朝阳区科信局）指导，定位为“人工智能安全产业创新策源地与特色集聚区”。360集团作为园区链主企业，提供技术支持，带动上下游企业集聚；电子城高科负责园区空间运营和企业服务。</p><p>北京市人民政府副秘书长舒毕磊，北京市经济和信息化局局长姜广智，朝阳区委书记吴小杰，北京电控党委副书记、总经理李前，朝阳区委常委、统战部部长韩雪，朝阳区副区长娄毅",
+      "url": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html",
+      "publishedAt": "Sun, 20 Dec 2026 19:12:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "9a313680751d49ea4619e5ae2181f8d2"
+    },
+    {
+      "title": "博世陈大宇：全球视眼，将中国智驾带向更广阔的市场",
+      "description": "<p><img src=\"https://static.leiphone.com/uploads/new/images/20261220/6b2783d9649c7.png?imageMogr2/quality/90\" /></p><p>陈大宇：各位来宾各位合作伙伴，大家好，非常高兴来到地平线的技术生态大会，我简单做一个自我介绍，我叫陈大宇，来自博世智能驾控中国区，负责智驾业务。</p><p>听了上午嘉宾们的很多讨论，我有一个感想：有些话题，尤其是今年发生的、关于整车出海的话题，让我印象特别深刻",
+      "url": "https://www.leiphone.com/category/transportation/tFLzc2amSPA7oExU.html",
+      "publishedAt": "Sun, 20 Dec 2026 15:30:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "619c2db1fc23c9316266ee4370bfe4f4"
+    },
+    {
+      "title": "New Berkshire buys push its Delta stake above 10%",
+      "description": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
+      "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+      "publishedAt": "Sun, 20 Dec 2026 12:30:21 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "f183c778b8b50be73e0d7102611f3488"
+    },
+    {
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "description": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "publishedAt": "Sat, 19 Dec 2026 14:59:19 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "80394bf4592f8fa789e54263e647a842"
+    },
+    {
+      "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+      "description": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+      "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+      "publishedAt": "Sat, 19 Dec 2026 12:00:01 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "602c64b0e8e180c4588e264e3f1e4f59"
+    },
+    {
+      "title": "曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体",
+      "description": "<section></section><section><section><section><section><section><section><section></section><section><section style=\"text-align: center;\"><span style=\"font-size: 24px;\">要闻提示</span></section><section><br /></section></section></section></section></sec",
+      "url": "https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html",
+      "publishedAt": "Mon, 21 Dec 2026 19:15:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "5a2e2f53b0a8b40284ee0779574111e0"
+    },
+    {
+      "title": "九章云极荣获雷峰网 “年度AI Infra计算优化突破奖”",
+      "description": "<p>12月19日，雷峰网在深圳举行的第九届全球人工智能与机器人大会（GAIR 2026）上揭晓AIR 50强榜单。九章云极DataCanvas获评“最佳基础设施奖”类别下的“年度AI Infra计算优化突破奖”。</p><p style=\"text-align: center;\"><img src=\"https://static.leiphone.com/uploads/new/images/20261221/6b2908ebf0ee1.png?imageView2/2/w/740\" /></",
+      "url": "https://www.leiphone.com/category/industrynews/wK2I8QCumHcMhKbs.html",
+      "publishedAt": "Mon, 21 Dec 2026 19:11:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "284f01bf9253237ece96aa80e68406d9"
+    },
+    {
+      "title": "零下40℃见真章，启境双智能旗舰驰骋漠河",
+      "description": "<p>低温启动、积雪遮线、冰雪打滑、弱信号和车内采暖，直接关系冬季出行的安全与舒适。启境汽车冰雪狂欢季围绕这些真实需求，检验双智能旗舰在极寒环境下的综合实力。</p><p>12月19日，在冬测最佳考场漠河，启境GT7、启境GX7双智能旗舰在零下40℃环境中，通过设置封闭场地冰雪驾控挑战、漠河至哈尔滨约1300公里跨城长测、荒野露营等体验环节，检验低附着路面操控、辅助驾驶、远途通信、续航能力等方面表现，真实全面地展示在用户面前。以技术实力筑牢冬季出行底气，让每一程都更安心、更舒适、更从容。</p>",
+      "url": "https://www.leiphone.com/category/industrynews/QnYOR6l33AKH9KUV.html",
+      "publishedAt": "Mon, 21 Dec 2026 18:51:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "43fc2d1c7684d8f524f7e058392a7b08"
+    },
+    {
+      "title": "Timothée Chalamet draws praise from Democrats after his SNL call for AI guardrails",
+      "description": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting SNL. Democrats took the moment to speak out.",
+      "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+      "publishedAt": "Mon, 21 Dec 2026 17:54:23 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "351d8345361c10ada43540291570f746"
+    },
+    {
+      "title": "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
+      "description": "Auction houses posted record sales this year, as a surge in millionaires and billionaires boosted demand for everything from whisky to dinosaur fossils.",
+      "url": "https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html",
+      "publishedAt": "Mon, 21 Dec 2026 17:51:04 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "0c2cf34560c9c70a23a85c7752e75a68"
+    },
+    {
+      "title": "一场周六的算力会议后，Gemini 三位技术负责人都走了",
+      "description": "<section style=\"text-align: center; margin: 0px 16px; line-height: 1.75em; display: block;\"><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261221/6b28ed5ef3a2f.jpg?imageMogr2/quality/90\" style=\"width: 100%; disp",
+      "url": "https://www.leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html",
+      "publishedAt": "Mon, 21 Dec 2026 17:20:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "75cac6b76f9ebaec29d718ca91f7401e"
+    },
+    {
+      "title": "智驾再不收费，这个行业就快撑不住了",
+      "description": "<section><section><section><section><section><section><section><section label=\"Powered by 135editor.com\"><section><section><section><span><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261221/6b28ede3ed414.jpg?i",
+      "url": "https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html",
+      "publishedAt": "Mon, 21 Dec 2026 17:17:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "f64c04ad1a51a193c297bb1f474cb4e0"
+    },
+    {
+      "title": "对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？",
+      "description": "<p>同一套智驾系统，装在两辆车上，到了同一个路口，一辆能干脆利落地掉头，另一辆却迟迟没有动作。</p><p>如果要让第二辆车也顺利掉头，除了改算法，还有一个办法，让后轮多转几度。</p><p>12月17日，全新智己LS9 2.0正式上市，起售价31.98万元，较一周前公布的预售权益价低了2万元。</p><p>雷峰网了解到，在这款大六座增程SUV上，全线控底盘、三颗激光雷达、英伟达Thor辅助驾驶芯片和高通骁龙SA8797座舱芯片，从入门版开始就全部配齐。</p><p><img border=\"",
+      "url": "https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html",
+      "publishedAt": "Mon, 21 Dec 2026 17:09:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "745fbc08c8733672a51652a4fbcfbbd8"
+    },
+    {
+      "title": "GPT-6.3 Astra，快被网友玩成「物理外挂」了",
+      "description": "<section style=\"text-align: center; margin: 0px 16px; line-height: 1.75em; display: block;\"><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261221/6b28e61bcf923.jpg?imageMogr2/quality/90\" style=\"width: 100%; disp",
+      "url": "https://www.leiphone.com/category/ai/c3giwNIT7JwV1sCL.html",
+      "publishedAt": "Mon, 21 Dec 2026 17:08:00 +0800",
+      "source": {
+        "name": "雷峰网"
+      },
+      "hash": "7edd4a5ecaab6d5c0fd93b6dff2e49f8"
+    }
+  ]
+}
