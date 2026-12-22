@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-22T16:31:20.704590",
+  "count": 20,
+  "news": [
+    {
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "description": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "publishedAt": "Tue, 22 Dec 2026 16:30:11 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "2ed892c2ed99c683faed5766d4abb2cf"
+    },
+    {
+      "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
+      "description": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
+      "publishedAt": "Tue, 22 Dec 2026 16:25:16 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "f4209898335159fd45d5194a5d8ac8e6"
+    },
+    {
+      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+      "description": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
+      "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+      "publishedAt": "Tue, 22 Dec 2026 16:23:03 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "a5d9f67743b2813e8aec4a1a3a3067ef"
+    },
+    {
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "description": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "publishedAt": "Tue, 22 Dec 2026 15:58:51 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "7cf19f591d1cdcad794f4078a43c71c5"
+    },
+    {
+      "title": "谷歌集中清退部分 AI Pro 违规订阅用户，黑五 99 美元优惠购买后也遭退款",
+      "description": "<p>IT之家 12 月 22 日消息，今日有大量用户反馈称，谷歌开始集中取消部分用户的 Google AI Pro 订阅，并通过原支付渠道自动退款。有用户咨询客服后得到的解释是，如果账号实际使用地区与付款资料所在地区不一致即可能触发风控机制。</p><p>据蓝点网及部分网友反馈，从 12 月 22 日起，部分此前通过黑五优惠开通 Google AI Pro 的用户陆续收到谷歌发送的自动退款邮件。邮件称，用户的 Google AI Pro 订阅已被取消，此前支付的款项将通过原支付渠道退还。不过，",
+      "url": "https://www.ithome.com/1/045/997.htm",
+      "publishedAt": "Tue, 22 Dec 2026 15:57:13 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "86354e9c18815c3aafe80b17b5d6cbcf"
+    },
+    {
+      "title": "消息称荣耀 2nm 骁龙旗舰芯阔折叠工程机电池 7K 开头：主打“超平整无感折痕”，春节后见",
+      "description": "<p>IT之家 12 月 22 日消息，博主 @数码闲聊站 今日发文透露，某厂搭载 2nm 骁龙处理器的阔折叠工程机的电池是 7K 开头，<strong>主打超平整无感折痕</strong>，春节后见。</p><blockquote><p>独家信息，2nm 骁龙阔折叠工程机的电池是 7K 开头，7.6 英寸阔屏的堆叠就这样了，听说这代铰链升级比较大，主打超平整无感折痕，2nm 性能 / 新硅电池 / 2 亿全焦段影像还是有亮点，春节后见。</p></blockquote><p style=\"te",
+      "url": "https://www.ithome.com/1/045/996.htm",
+      "publishedAt": "Tue, 22 Dec 2026 15:54:36 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "71f60b1cb545cb9fedeb2dc064aab6d2"
+    },
+    {
+      "title": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证",
+      "description": "<p>IT之家 12 月 22 日消息，12 月 21 日，无锡梁溪科技城数智经济产业园内，搭载昇腾 950DT 芯片的智能算力集群正式上线。</p><p>这是无锡首个搭载该芯片的智能算力集群，作为梁溪科技城公共算力服务平台的核心工程，面向人工智能产业提供国产高性能算力供给。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/20",
+      "url": "https://www.ithome.com/1/045/995.htm",
+      "publishedAt": "Tue, 22 Dec 2026 15:48:21 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "9361aa116d4a89fdfeba85ff445476c8"
+    },
+    {
+      "title": "支持侧载！华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.136 升级，允许安装非应用市场 App",
+      "description": "<p>IT之家 12 月 22 日消息，华为官方今日发布多款 MateBook 鸿蒙电脑的版本升级说明，宣布 MateBook Pro、MateBook Fold 非凡大师、MateBook 14 鸿蒙版、MateBook Pro S 等系列推送了 <strong>HarmonyOS 7.0.0.136SP7</strong> 升级。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome",
+      "url": "https://www.ithome.com/1/045/994.htm",
+      "publishedAt": "Tue, 22 Dec 2026 15:47:22 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "34d0bb44129163162f31616ec8b77965"
+    },
+    {
+      "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+      "description": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
+      "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+      "publishedAt": "Tue, 22 Dec 2026 15:46:19 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "c8ae6cd8c3f6d1b29f7ff2037cd5caac"
+    },
+    {
+      "title": "黄仁勋：已将英伟达接班人规划写成文件，为董事会选出下一任 CEO 创造条件",
+      "description": "<p>IT之家 12 月 22 日消息，英伟达 CEO 黄仁勋近日接受《No PriorsPod》播客专访，这是他复任英伟达 CEO 后首次接受专访。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/0eaed0e8-7528-40a3-a610-1e35220c0c30.png\" /></p><p>黄仁勋这次谈",
+      "url": "https://www.ithome.com/1/045/993.htm",
+      "publishedAt": "Tue, 22 Dec 2026 15:40:56 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "191b471135a75024ad9cbbc21d20d02b"
+    },
+    {
+      "title": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies",
+      "description": "Nvidia Corp. Chief Executive Officer Jensen Huang said he recently worked with the board to establish a plan for succession should the company once again find itself suddenly without a CEO.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies",
+      "publishedAt": "Tue, 22 Dec 2026 15:35:57 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "53467c2f54cdfd76f560862d51c0a358"
+    },
+    {
+      "title": "AI 订阅太贵催生算力黑市：200 美元年费账号仅卖 3 美元，初创公司损失超 4100 万美元",
+      "description": "<p>IT之家 12 月 22 日消息，随着 AI 使用成本持续上涨，围绕 AI 模型访问权限和 Token 额度的盗取、倒卖行为也催生了地下交易市场。</p><p>据彭博社今日报道，科技咨询公司 Eight Arms Intelligence 最新研究显示，仅 <span class=\"link-text-start-with-http\">Plati.Market</span> 和 GGSel 这两个线上交易平台，AI 初创公司因账号倒卖遭受的损失就已至少达到 4,100 万美元<span c",
+      "url": "https://www.ithome.com/1/045/990.htm",
+      "publishedAt": "Tue, 22 Dec 2026 15:29:57 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "3eb9d5d0d7b0d3993a39bd0a473b4242"
+    },
+    {
+      "title": "OPPO Pad 5 Pro 平板颜色命名变更，晨曦金 / 摩卡棕 / 莫奈紫改为金色 / 棕色 / 紫色",
+      "description": "<p>IT之家 12 月 22 日消息，今年 4 月，<a href=\"https://www.ithome.com/0/943/152.htm\" target=\"_blank\">OPPO Pad 5 Pro 平板正式发布</a>，该机配备 13.2 英寸 3.4K 原彩屏、搭载第五代骁龙 8 至尊版芯片、内置 13380mAh 大电池，售价 4299 元起。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https",
+      "url": "https://www.ithome.com/1/045/988.htm",
+      "publishedAt": "Tue, 22 Dec 2026 15:26:20 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "412d7f9bafe121fa083f3fb6cf365331"
+    },
+    {
+      "title": "Wedbush Sees Long-Term Opportunity for Anthropic Shares",
+      "description": "Anthropic releases two new AI models that are designed to solve complex business tasks. But they cost the same as other models that came out earlier this year. Ygal Arounian of Wedbush says in a note that new models have been proven to drive revenue ",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/wedbush-sees-long-term-opportunity-for-anthropic-shares-video",
+      "publishedAt": "Tue, 22 Dec 2026 15:25:02 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "0567d5b2a99ca554bb627c2e597da17d"
+    },
+    {
+      "title": "华为、中国电信、国盾量子完成量子与光网络融合空芯共纤工程验证：64.6km 光缆实现 24Tbps 传输",
+      "description": "<p>IT之家 12 月 22 日消息，中国电信研究院今日发文，宣布联合科大国盾量子技术股份有限公司、华为技术有限公司，在运营商现网完成量子与光网络融合空芯共纤工程验证，实现大容量密集波分复用光通信业务与商用量子密钥分发系统在真实网络环境下稳定共用光纤传输。</p><p>此次验证围绕长距离传输和高容量城域网络两类场景展开，项目团队依托空芯光纤，提出波道、功率、系统多维协同优化的共纤传输工程方案，并完成商用量子密钥分发设备与高速光传输设备的现网兼容性验证。</p><p>在长距离传输场景中，项目团队",
+      "url": "https://www.ithome.com/1/045/986.htm",
+      "publishedAt": "Tue, 22 Dec 2026 15:14:05 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "76f0e2f3ec2516564bdfee0443568863"
+    },
+    {
+      "title": "TCL 公布 CES 2027 参展阵容，全球首发 115 英寸 SQD-Mini LED 电视",
+      "description": "<p>IT之家 12 月 22 日消息，TCL 于 12 月 17 日宣布将携多款全球首发产品亮相 CES 2027，参展主题为“AI for Real”。其中，最新款 115 英寸 SQD-Mini LED 电视将作为重点产品迎来全球首秀。</p><p>根据 TCL 官方公告，此次参展产品涵盖电视、显示器、移动设备、家用电器和能源产品等多个品类。TCL 还将在名为“Screen Universe”的展示区域呈现最新款 NXTPAPER 产品，进一步展示其在显示技术及相关产品领域的布局。</p>",
+      "url": "https://www.ithome.com/1/045/984.htm",
+      "publishedAt": "Tue, 22 Dec 2026 15:03:08 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "7d4f5e3b2695b51827ccd87e79eccd51"
+    },
+    {
+      "title": "OpenAI 将在加拿大多伦多开设办公室，大幅扩充当地团队",
+      "description": "<p>IT之家 12 月 22 日消息，OpenAI 今天宣布，<strong>公司将在加拿大多伦多成立办公室</strong>。这家公司此前已在伦敦、新加坡等地设立办事处，拓展全球业务布局。</p><p><strong>OpenAI 称其将大幅扩充多伦多研究团队</strong>，创造新的就业岗位，让更多加拿大人有机会在本国发展 AI 职业履历。</p><p>IT之家注意到，OpenAI 表示，加拿大目前已成为其全球 API 开发者数量排名前十的市场。业务合作方面，加拿大零售商 Loblaw ",
+      "url": "https://www.ithome.com/1/045/961.htm",
+      "publishedAt": "Tue, 22 Dec 2026 14:49:13 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "4ae4606404ed33c8eb984219382529e0"
+    },
+    {
+      "title": "中国半导体行业协会就美国《出口管制现代化法案》发表声明，呼吁业界同仁不要再抱有任何幻想",
+      "description": "<p>IT之家 12 月 22 日消息，中国半导体行业协会今日就美国《出口管制现代化法案》发表声明，称它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击。协会也呼吁业界同仁不要再抱有任何幻想。</p><p>IT之家附声明原文如下：</p><blockquote><p style=\"text-align: center;\">中国半导体行业协会</p><p style=\"text-align: center;\">声明</p><p>今日冬至，北半球迎来一年中黑夜最长的一天。美国也即",
+      "url": "https://www.ithome.com/1/045/957.htm",
+      "publishedAt": "Tue, 22 Dec 2026 14:19:26 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "c8812ece67acd2db1f93aa2a196d99bb"
+    },
+    {
+      "title": "索尼 & 任天堂《塞尔达传说》真人电影首支预告片公开，2027 年 4 月 30 日上映",
+      "description": "<p>IT之家 12 月 22 日消息，索尼影业、任天堂今晚通过一场专门的直面会，首次公开了《塞尔达传说》真人电影的首支预告片，首次展示了海拉鲁王国的真人影像，以及林克、塞尔达等角色的电影形象。</p><p>任天堂宣布，该影片已定档 2027 年 4 月 30 日全球上映，但日本地区将提前至 4 月 29 日上映，中国内地暂未定档。宫本茂在直面会上确认，电影目前已经进入最后剪辑阶段。</p><p style=\"text-align: center;\"><img class=\"nowebp no-",
+      "url": "https://www.ithome.com/1/045/956.htm",
+      "publishedAt": "Tue, 22 Dec 2026 14:18:16 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "4a569427aa4c72fa7f7949155cd4ebf0"
+    },
+    {
+      "title": "铭凡将推英特尔 \"Nova Lake H\" 迷你主机，多款 AMD \"Medusa Point\" 新品泄露",
+      "description": "<p>IT之家 12 月 22 日消息，外媒 VideoCardz 注意到，迷你主机制造商 MINISFORUM（铭凡）在其 CES 2027 专题页中预览了<strong>搭载第 4 代英特尔酷睿 Ultra 处理器 \"Nova Lake H\" 的紧凑型游戏迷你主机 M3</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploa",
+      "url": "https://www.ithome.com/1/045/954.htm",
+      "publishedAt": "Tue, 22 Dec 2026 14:16:44 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "e67556a4ed0499b0cfa04bc391e0501c"
+    }
+  ]
+}
