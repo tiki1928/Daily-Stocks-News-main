@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-25T16:16:09.611551",
+  "count": 20,
+  "news": [
+    {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "description": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "publishedAt": "Wed, 23 Dec 2026 22:12:49 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "73018b7613cf67aa249caa215db217a1"
+    },
+    {
+      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "description": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "publishedAt": "Wed, 23 Dec 2026 21:55:01 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "b62fc91c8b739cc4754fb5285673c93e"
+    },
+    {
+      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "description": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "publishedAt": "Wed, 23 Dec 2026 21:37:12 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "9abfc855169a8f57442fe4024ee307d9"
+    },
+    {
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "description": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "publishedAt": "Wed, 23 Dec 2026 17:10:38 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "0cda1c2d2553d1e8a1bca9bfebdc53ec"
+    },
+    {
+      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+      "description": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
+      "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+      "publishedAt": "Wed, 23 Dec 2026 16:40:33 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "aac71f9b0c4efbdb3379dd58f553fc26"
+    },
+    {
+      "title": "Republicans are losing faith in the economy under Trump, surveys show",
+      "description": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
+      "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+      "publishedAt": "Wed, 23 Dec 2026 15:03:18 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "680366e3f4c98a97b324f72a4d74d7be"
+    },
+    {
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "description": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+      "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+      "publishedAt": "Wed, 23 Dec 2026 12:00:01 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "55a4b1b19946879b0d033b12d0a7116b"
+    },
+    {
+      "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+      "description": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+      "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "publishedAt": "Wed, 23 Dec 2026 04:45:19 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "e258b7ff195b03486564509937c77457"
+    },
+    {
+      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+      "description": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+      "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+      "publishedAt": "Wed, 23 Dec 2026 00:08:53 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "423b071e9ede5b3e1bb6bcac0aeb0911"
+    },
+    {
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "description": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "publishedAt": "Thu, 24 Dec 2026 16:34:28 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "2d6261abeb7740663fa534e28fab5546"
+    },
+    {
+      "title": "AI Trade Faces Test on Returns Says Troy Gayeski",
+      "description": "Troy Gayeski, chief market strategist at Future Standard, said that he's already looking ahead to 2028 to see how 'sustainable and durable' the capex spending on AI proves to be and if there will be good returns for the US economy. Gayeski said that ",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/ai-trade-faces-test-on-returns-says-troy-gayeski-video",
+      "publishedAt": "Thu, 24 Dec 2026 16:19:29 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "78af80798f37772d9ca9d8c6f2f0a113"
+    },
+    {
+      "title": "S&P 500 Notches Back-to-Back Weekly Gains as China Truce Extends",
+      "description": "US stocks finished higher Thursday ahead of the Christmas holiday, bolstered by a trade truce extension between the US and China that helped the S&amp;P 500 Index deliver its first back-to-back weekly gains since early September.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends",
+      "publishedAt": "Thu, 24 Dec 2026 14:20:34 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "2e896f059fd45b4e19f940859e7ae379"
+    },
+    {
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "description": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "publishedAt": "Thu, 24 Dec 2026 06:41:17 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "a0e38f807857e2827ea83432d9a8c9ce"
+    },
+    {
+      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "description": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "publishedAt": "Thu, 24 Dec 2026 06:07:43 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "bca266e8ac0330f12e408520afb25c5a"
+    },
+    {
+      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "description": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "publishedAt": "Thu, 24 Dec 2026 06:00:02 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "55f1dc8bda30fcae3a730bf22c83848c"
+    },
+    {
+      "title": "地平线CEO余凯：边缘计算是自动驾驶的技术基石",
+      "description": "作者：权小星\n　　随着人工智能行业的发展，以及应用场景的铺开，人工智能在加速融入到人们的生活、生产流程，而且随着人工智能产品的更新换代、智能计算场景的多样化，在对于人工智能硬件、算法及芯片的要求提高的同时，人工智能的主要攻坚方向也从云端向边缘侧迁移。\n　　可....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ifxeuwwr7419616.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 05:54:17 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "df920d5587ccf451e91b844caef3eaaa"
+    },
+    {
+      "title": "赚了10亿美金，陌陌却不是阿里投资的成功案例？",
+      "description": "原标题：赚了10亿美金，陌陌却不是阿里的成功案例？| 前操盘手回忆（五）\n　　虎嗅注：本文是《阿里投资：一个昔日操盘者的回忆和思考》的第五篇。在前面的章节里，张鸿平讲述了阿里投天宇朗通、投陌陌、投快的的故事。一个急需解答的问题或许是，作为产业资本，到底该如何衡....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6656954.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 04:38:57 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "577c855f6a4126a63ce896b54b1797f8"
+    },
+    {
+      "title": "解密阿里合伙人 “接班人”创新样本",
+      "description": "作者：李立\n　　刚在杭州落幕的阿里巴巴2018全球投资者大会，是阿里巴巴宣布“传承计划”之后的第一次投资者大会。作为阿里巴巴传承计划的重要基石，阿里独特的合伙人制度成为投资人和外界关注的焦点。\n　　表面上看，传承计划的直接体现是创始人马云交棒现任CEO 张勇，背后则....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6563740.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 03:42:46 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "fa033c8285014b7d9cad074a9c14c818"
+    },
+    {
+      "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
+      "description": "<p>IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。</p><p>由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。</p><p>印西市因数据中心高度集中，被称为日本的“数据中心银座”。该市位于东京东北方向，距离东京约 32 公里，拥有数据中心所需的电力和光纤网络基础设施，近年",
+      "url": "https://www.ithome.com/1/047/762.htm",
+      "publishedAt": "Fri, 25 Dec 2026 15:25:32 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "65cc7eaedc90da3809bc5a703edb5b51"
+    },
+    {
+      "title": "七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”",
+      "description": "<p>IT之家 12 月 25 日消息，七彩虹 (Colorful) 早些时候上线官网的 iGame X870E VULCAN X OC V14 现已销售解禁。其<strong>定价为 3999 元</strong>，持平同配置的“白火神” iGame X870E VULCAN W OC V14。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsupl",
+      "url": "https://www.ithome.com/1/047/761.htm",
+      "publishedAt": "Fri, 25 Dec 2026 15:19:46 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "059788754b0c0798ec29f7bbe28f0f43"
+    }
+  ]
+}
