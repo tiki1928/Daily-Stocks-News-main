@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-26T15:32:11.746620",
+  "count": 20,
+  "news": [
+    {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "description": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "publishedAt": "Wed, 23 Dec 2026 22:12:49 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "73018b7613cf67aa249caa215db217a1"
+    },
+    {
+      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "description": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "publishedAt": "Wed, 23 Dec 2026 21:55:01 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "b62fc91c8b739cc4754fb5285673c93e"
+    },
+    {
+      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "description": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "publishedAt": "Wed, 23 Dec 2026 21:37:12 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "9abfc855169a8f57442fe4024ee307d9"
+    },
+    {
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "description": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "publishedAt": "Wed, 23 Dec 2026 17:10:38 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "0cda1c2d2553d1e8a1bca9bfebdc53ec"
+    },
+    {
+      "title": "Republicans are losing faith in the economy under Trump, surveys show",
+      "description": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
+      "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+      "publishedAt": "Wed, 23 Dec 2026 15:03:18 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "680366e3f4c98a97b324f72a4d74d7be"
+    },
+    {
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "description": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+      "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+      "publishedAt": "Wed, 23 Dec 2026 12:00:01 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "55a4b1b19946879b0d033b12d0a7116b"
+    },
+    {
+      "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+      "description": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+      "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "publishedAt": "Wed, 23 Dec 2026 04:45:19 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "e258b7ff195b03486564509937c77457"
+    },
+    {
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "description": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "publishedAt": "Thu, 24 Dec 2026 06:41:17 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "a0e38f807857e2827ea83432d9a8c9ce"
+    },
+    {
+      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "description": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "publishedAt": "Thu, 24 Dec 2026 06:07:43 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "bca266e8ac0330f12e408520afb25c5a"
+    },
+    {
+      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "description": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "publishedAt": "Thu, 24 Dec 2026 06:00:02 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "55f1dc8bda30fcae3a730bf22c83848c"
+    },
+    {
+      "title": "地平线CEO余凯：边缘计算是自动驾驶的技术基石",
+      "description": "作者：权小星\n　　随着人工智能行业的发展，以及应用场景的铺开，人工智能在加速融入到人们的生活、生产流程，而且随着人工智能产品的更新换代、智能计算场景的多样化，在对于人工智能硬件、算法及芯片的要求提高的同时，人工智能的主要攻坚方向也从云端向边缘侧迁移。\n　　可....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ifxeuwwr7419616.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 05:54:17 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "df920d5587ccf451e91b844caef3eaaa"
+    },
+    {
+      "title": "赚了10亿美金，陌陌却不是阿里投资的成功案例？",
+      "description": "原标题：赚了10亿美金，陌陌却不是阿里的成功案例？| 前操盘手回忆（五）\n　　虎嗅注：本文是《阿里投资：一个昔日操盘者的回忆和思考》的第五篇。在前面的章节里，张鸿平讲述了阿里投天宇朗通、投陌陌、投快的的故事。一个急需解答的问题或许是，作为产业资本，到底该如何衡....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6656954.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 04:38:57 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "577c855f6a4126a63ce896b54b1797f8"
+    },
+    {
+      "title": "解密阿里合伙人 “接班人”创新样本",
+      "description": "作者：李立\n　　刚在杭州落幕的阿里巴巴2018全球投资者大会，是阿里巴巴宣布“传承计划”之后的第一次投资者大会。作为阿里巴巴传承计划的重要基石，阿里独特的合伙人制度成为投资人和外界关注的焦点。\n　　表面上看，传承计划的直接体现是创始人马云交棒现任CEO 张勇，背后则....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6563740.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 03:42:46 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "fa033c8285014b7d9cad074a9c14c818"
+    },
+    {
+      "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
+      "description": "<p>IT之家 12 月 26 日消息，据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等<strong>创意性环节，应当由人类来完成</strong>。</p><p>他表示，人工智能将主要用于检查错误等旨在提升业务效率的方面。</p><p>卡普空已明确方针，<strong>不会在产品中使用由 AI 生成的素材</strong>。辻本春弘表示，对于那些需要开发者发挥创造力的工作，“我们并不打算用 AI 来替代”。</p><p>IT之家注意到，辻本春弘这一立",
+      "url": "https://www.ithome.com/1/047/989.htm",
+      "publishedAt": "Sat, 26 Dec 2026 15:04:11 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "17c17c9b86be928312103d4e4a4cce3b"
+    },
+    {
+      "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
+      "description": "<p>IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。</p><h3>IT之家整理如下：</h3><p><strong>系统</strong></p><ul class=\" list-paddingleft-2\"><li><p>新增录屏批注功能，录屏时支持实时手写、圈画、标注重点，边录边批注，内容更直观 (开",
+      "url": "https://www.ithome.com/1/047/988.htm",
+      "publishedAt": "Sat, 26 Dec 2026 15:03:12 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "3dea28b1a65c1a3aeca2847fe6279a6c"
+    },
+    {
+      "title": "项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力",
+      "description": "<p>IT之家 12 月 26 日消息，去中心化网络项目 Freenet 于当地时间 12 月 25 日正式发布 1.0 版本。</p><p>这个最初于 1999 年在爱丁堡大学启动的项目，在经历约 25 年的演进后，终于将一套无需服务器、应用运行在用户电脑上的去中心化网络推到了“正式版”阶段。不过，Freenet 虽然是去中心化网络，但是它并不能让你匿名上网。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"http",
+      "url": "https://www.ithome.com/1/047/986.htm",
+      "publishedAt": "Sat, 26 Dec 2026 14:35:06 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "1c567b27b95118544dbfcce6c6afd199"
+    },
+    {
+      "title": "奇瑞全新艾瑞泽 7 部分规格公布，12 月 28 日全球上市",
+      "description": "<p>IT之家 12 月 26 日消息，奇瑞全新艾瑞泽 7 将于 12 月 28 日在山城重庆正式上市，官方现已公布这款新车的部分规格。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/e852eff2-04ad-49ea-bea6-b4454e0c630f.jpg\" /></p><p>据介绍，全新艾瑞泽 7 采",
+      "url": "https://www.ithome.com/1/047/985.htm",
+      "publishedAt": "Sat, 26 Dec 2026 14:31:36 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "0503a5e0e70a804794b1c41c08be960c"
+    },
+    {
+      "title": "用时约 20 个月，蔚来 firefly 萤火虫第 11 万台交付",
+      "description": "<p>IT之家 12 月 26 日消息，蔚来 firefly 萤火虫今日宣布，今日在上海迎来<strong>第 11 万台交付</strong>。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/f6bf0a4b-1a57-4618-8087-9baccee8254c.jpg?x-bce-process=image/forma",
+      "url": "https://www.ithome.com/1/047/984.htm",
+      "publishedAt": "Sat, 26 Dec 2026 14:23:46 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "c2753a46c587b6ed4a70e7fe6ef27ec0"
+    },
+    {
+      "title": "索尼 PS5 最新 14.42 固件发布约一周后遭破解，ElNino 越狱工具新增支持",
+      "description": "<p>IT之家 12 月 26 日消息，索尼 PS5 游戏主机最新系统固件 14.42 已被破解，浏览器越狱工具 ElNino 现已支持最新的 14.42 版本固件。</p><p>值得注意的是，这次更新距离索尼发布 14.42 固件仅过去约一周，开发者还透露，DeepSeek AI 在此次越狱工具的部分开发过程中提供了帮助。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/",
+      "url": "https://www.ithome.com/1/047/983.htm",
+      "publishedAt": "Sat, 26 Dec 2026 14:23:07 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "4db47282d9a426687c14d5dc5690d61a"
+    },
+    {
+      "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
+      "description": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
+      "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
+      "publishedAt": "Sat, 26 Dec 2026 14:06:01 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "7d4c8581621bae8b2249eae27e9faf35"
+    }
+  ]
+}
