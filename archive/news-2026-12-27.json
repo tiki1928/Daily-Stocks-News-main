@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-27T15:53:12.715772",
+  "count": 20,
+  "news": [
+    {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "description": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "publishedAt": "Wed, 23 Dec 2026 22:12:49 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "73018b7613cf67aa249caa215db217a1"
+    },
+    {
+      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "description": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "publishedAt": "Wed, 23 Dec 2026 21:55:01 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "b62fc91c8b739cc4754fb5285673c93e"
+    },
+    {
+      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "description": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "publishedAt": "Wed, 23 Dec 2026 21:37:12 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "9abfc855169a8f57442fe4024ee307d9"
+    },
+    {
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "description": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "publishedAt": "Wed, 23 Dec 2026 17:10:38 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "0cda1c2d2553d1e8a1bca9bfebdc53ec"
+    },
+    {
+      "title": "Republicans are losing faith in the economy under Trump, surveys show",
+      "description": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
+      "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+      "publishedAt": "Wed, 23 Dec 2026 15:03:18 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "680366e3f4c98a97b324f72a4d74d7be"
+    },
+    {
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "description": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+      "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+      "publishedAt": "Wed, 23 Dec 2026 12:00:01 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "55a4b1b19946879b0d033b12d0a7116b"
+    },
+    {
+      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "description": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "publishedAt": "Thu, 24 Dec 2026 06:07:43 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "bca266e8ac0330f12e408520afb25c5a"
+    },
+    {
+      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "description": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "publishedAt": "Thu, 24 Dec 2026 06:00:02 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "55f1dc8bda30fcae3a730bf22c83848c"
+    },
+    {
+      "title": "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击",
+      "description": "<p>IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。</p><p>这是自今年 9 月以来，<strong>黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例</strong>。</p><p>据每日经济新闻报道，12 月 27 日，<strong>多家支付机构证实，近日确实受到了攻击</strong>。有",
+      "url": "https://www.ithome.com/1/048/264.htm",
+      "publishedAt": "Sun, 27 Dec 2026 15:20:24 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "d1f6c105e41789c4e75c39b155e9fe40"
+    },
+    {
+      "title": "谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系",
+      "description": "<p>IT之家 12 月 27 日消息，现代密码学是互联网安全的底层支撑，覆盖私人通信、金融系统、软件更新、云基础设施等核心场景。密码分析领域的最新研究进展显示，在 AI 或量子计算机辅助的攻击下，部分广泛部署的加密方案安全性已不如预期，其中 AI 加速密码分析带来的破解风险正快速上升。</p><p style=\"text-align: center;\"><img alt=\"谷歌 Gemini 密码分析防护宣传图\" class=\"nowebp\" src=\"https://img.ithome.c",
+      "url": "https://www.ithome.com/1/048/262.htm",
+      "publishedAt": "Sun, 27 Dec 2026 15:05:29 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "e2f820a8f1a7121a5d3fa653412119d8"
+    },
+    {
+      "title": "今日宜休王腾预告枕头产品下月登场：光成本就不止两位数",
+      "description": "<p>IT之家 12 月 27 日消息，12 月 26 日，今日宜休创始人王腾在社交平台回复网友时透露，品牌预计将于 2027 年 1 月推出一款主打护颈功能的枕头。</p><p>王腾表示，目前市面上一些热销枕头普遍偏软，<strong>有护颈需求的消费者可以等一等今日宜休的新品</strong>。关于价格，王腾称这款枕头的成本已经不止两位数，具体售价暂未公布。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" sr",
+      "url": "https://www.ithome.com/1/048/261.htm",
+      "publishedAt": "Sun, 27 Dec 2026 15:01:45 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "022d97e5d60da803319f74aa4c75f5c8"
+    },
+    {
+      "title": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天",
+      "description": "<p>IT之家 12 月 27 日消息，继 6 天前提出伯奇和斯温纳顿-戴尔猜想（BSD 猜想）弱形式的证明后，OpenAI 已于当地时间 12 月 25 日在其官方 GitHub 数学仓库中推送了新的预印本论文与配套文件，宣称证明了强 BSD 猜想（包含首项非零系数公式）以及更广泛的数域上阿贝尔簇的 BSD 猜想。</p><p>根据仓库更新日志，OpenAI 于 12 月 25 日上传了多篇数学手稿，其中包括阿贝尔簇版本论文《The Birch and Swinnerton-Dyer conj",
+      "url": "https://www.ithome.com/1/048/260.htm",
+      "publishedAt": "Sun, 27 Dec 2026 14:42:08 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "63e37cade3410edd764ff478b57dd336"
+    },
+    {
+      "title": "何刚称华为手机目标重返 2 亿台发货量，历史峰值 2019 年曾超 2.4 亿台",
+      "description": "<p>IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，谈及了自己心目中华为终端的下一个里程碑。</p><p>他提到，现有业务里最重要的度量的标准就是手机发货。这两年其实手机由于内存涨价，大家整个市场都在下滑。自己过去的定的目标，<strong>就是手机重返一亿台到两亿台（发货）</strong>。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.",
+      "url": "https://www.ithome.com/1/048/259.htm",
+      "publishedAt": "Sun, 27 Dec 2026 14:30:56 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "72aa27d326b786893729bf826291d7bc"
+    },
+    {
+      "title": "开发者将可启动 Linux 与《毁灭战士》塞进 4.1MB PNG 图片，改后缀为 .html 即可浏览器运行",
+      "description": "<p>IT之家 12 月 27 日消息，据外媒 Tom's Hardware 报道，一名开发者推出了名为 Dope OS 的项目，将可启动的轻量级 Linux 系统以及经典游戏《毁灭战士》（Doom）打包进了一张普通的图片文件中：平时打开只是一张图片，但只要把扩展名改为 .html 并用浏览器打开，就能直接启动 Linux。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/",
+      "url": "https://www.ithome.com/1/048/257.htm",
+      "publishedAt": "Sun, 27 Dec 2026 14:20:28 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "f1eb8f1430facc901aa45e0531a9498e"
+    },
+    {
+      "title": "影驰 GeForce RTX 3070 Ti FIRE 显卡在售，3599 元",
+      "description": "<p>IT之家 12 月 27 日消息，影驰 (GALAX) 现已在电商平台上架 GeForce RTX 3070 Ti FIRE 显卡，到手价 3,599 元。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/637ddabe-139b-49bd-860b-281429056ee6.jpg\" /></p><p>",
+      "url": "https://www.ithome.com/1/048/256.htm",
+      "publishedAt": "Sun, 27 Dec 2026 14:20:11 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "653afbcca6ecc4e7495fb4089099bfe8"
+    },
+    {
+      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+      "description": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+      "publishedAt": "Sun, 27 Dec 2026 14:17:41 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "4fcfa6289132170d95cfdef0f27fea5f"
+    },
+    {
+      "title": "国内首台：海目星 Micro LED 晶圆无接触 EL 巨量检测设备发布，约 11 分钟全检单片 4 英寸晶圆",
+      "description": "<p>IT之家 12 月 27 日消息，海目星于 12 月 25 日宣布，Micro LED 晶圆无接触 EL 巨量检测设备正式发布，系国内首台。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/2d34004e-39bc-49e3-83b1-ade4ad37de5f.jpg?x-bce-process=image/forma",
+      "url": "https://www.ithome.com/1/048/255.htm",
+      "publishedAt": "Sun, 27 Dec 2026 14:08:37 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "01f7db5d1db513daf026b824b9fb823d"
+    },
+    {
+      "title": "百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证",
+      "description": "<p>IT之家 12 月 27 日消息，据每日经济新闻今日报道，12 月 26 日，在 2026 首届未来太空产业大会上，百度智能云太空智能业务负责人张健男透露，百度方面正基于昆仑芯，<strong>与多家太空算力创业公司联合开展芯片抗辐射改造等探索</strong>，预计 2027 年下半年与几家太空算力公司启动联合验证。</p><p>据现场信息，百度智能云以全栈 AI 参与商业航天全产业链，业务聚焦太空算力场景。张健男表示，目前相关改造进展“比较快”。</p><p>IT之家注意到，本次大会在",
+      "url": "https://www.ithome.com/1/048/254.htm",
+      "publishedAt": "Sun, 27 Dec 2026 14:07:02 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "0e4877e615c00f1de9fcc79dac552e1a"
+    },
+    {
+      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "description": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "publishedAt": "Sun, 27 Dec 2026 13:42:06 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "cd67d3ea61d8f49277b895d221c490b5"
+    },
+    {
+      "title": "华为何刚谈麒麟芯片回归，透露在 2023 年 Mate 60 上市的时间点才有了自主可控的半导体芯片",
+      "description": "<p>IT之家 12 月 27 日消息，在脱不花主持的《长谈》最新一期节目中，华为董事、终端 BG CEO 何刚谈及了麒麟芯片的回归。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2023/9/59adb3cf-3469-4872-aa01-7fa2fd262cf9.jpg?x-bce-process=image/auto-orient,",
+      "url": "https://www.ithome.com/1/048/252.htm",
+      "publishedAt": "Sun, 27 Dec 2026 13:40:26 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "ef0a0712950031807f1f5dabed61e780"
+    }
+  ]
+}
