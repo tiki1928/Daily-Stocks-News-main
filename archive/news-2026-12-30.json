@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-30T19:38:31.974855",
+  "count": 20,
+  "news": [
+    {
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "description": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "publishedAt": "Wed, 30 Dec 2026 18:24:15 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "ac80b637cd51a14d65e1ac0666e6e0a3"
+    },
+    {
+      "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+      "description": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
+      "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+      "publishedAt": "Wed, 30 Dec 2026 18:14:38 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "1d69dc4f6aa5d13654a23245cffda7b7"
+    },
+    {
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "description": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "publishedAt": "Wed, 30 Dec 2026 16:39:00 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "6e52bb3201215e98b3006cb723dc5c72"
+    },
+    {
+      "title": "Palo Alto, Anthropic, and NRG All Rise",
+      "description": "Today's biggest winners and losers in the stock market.\n\nOn this episode of Stock Movers:\n\n- Palo Alto Networks (PANW) shares are moving after they were cut to hold at StoneX, citing valuation and acquisitions.\n\n- Anthropic (ANT) shares are among AI ",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/palo-alto-anthropic-and-nrg-all-rise-video",
+      "publishedAt": "Wed, 30 Dec 2026 15:59:49 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "0504925e7c7615a7cf75ebb1836e3b51"
+    },
+    {
+      "title": "SpaceX, Tesla Lose Anthropic AI Access After Reported Covert Model Use",
+      "description": "Elon Musk said SpaceX and Anthropic PBC had resolved their differences over access to Anthropic’s artificial intelligence models, disputing a New York Times report that Musk’s company had been cut off from the technology after using it improperly.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+      "publishedAt": "Wed, 30 Dec 2026 15:58:50 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "042919061897b71df774b9ba35810bb5"
+    },
+    {
+      "title": "索尼 PS6 芯片疑遭曝光，AMD RDNA 5 驱动显示“ATLite1”已达 B0 修订",
+      "description": "<p>IT之家 12 月 30 日消息，Wccftech 今日报道，索尼 PlayStation 6（PS6）芯片研发可能已经进入较为成熟的阶段。</p><p>AnandTech 论坛用户 SixPie 今日在 AMD 即将推出的 Alpha Trion（RDNA 5）Windows 驱动中，发现了疑似与索尼下一代游戏主机有关的芯片代号，其中 ATLite1 已标记为 B0 修订版本。</p><p style=\"text-align: center;\"><img class=\"nowebp no",
+      "url": "https://www.ithome.com/1/050/060.htm",
+      "publishedAt": "Wed, 30 Dec 2026 15:57:59 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "6da00b579c5182c8b384bfd9d52e0004"
+    },
+    {
+      "title": "AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现",
+      "description": "<p>IT之家 12 月 30 日消息，X 用户 @ayro0x 昨日发帖称，OpenAI 最新 GPT-6.3 Astra 模型仅用 3 分钟 51 秒就找到了 MH370。相比之下，人类耗时 12 年，花费约 2 亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 13.36 亿元人民币）</span>，扫描超过 12 万平方公里海域，仍未找到飞机主体残骸。</p><p>这一消息很快在各大平台传播开来，仅 X 平台原文目前浏览量就已经超过 56 万",
+      "url": "https://www.ithome.com/1/050/058.htm",
+      "publishedAt": "Wed, 30 Dec 2026 15:39:26 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "95de3fc75afdf16e4b3063fdd88a1c1d"
+    },
+    {
+      "title": "华为 Mate XT 非凡大师三折叠手机获 HarmonyOS 7.0.0.130 升级，新增三分屏窗口等功能",
+      "description": "<p>IT之家 12 月 30 日消息，华为官方今日宣布，Mate XT 非凡大师初代三折叠手机开启鸿蒙<strong> HarmonyOS 7.0.0.130 SP6</strong> 版本升级。据介绍，新版本桌面新增 AI 快捷栏，同时带来了智感畅行模式、待机屏保、三分屏窗口等功能。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/202",
+      "url": "https://www.ithome.com/1/050/057.htm",
+      "publishedAt": "Wed, 30 Dec 2026 15:36:55 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "7213ddd60a2dee807278b8a42c85e071"
+    },
+    {
+      "title": "Italy Warns of Tenfold Surge in Cyberattacks Ahead of Election",
+      "description": "Cyberattacks in Italy have surged more than ten times in the past three months compared to last year, according to government officials, who warned against systemic risks to critical industries.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-warns-of-tenfold-surge-in-cyberattacks-ahead-of-election",
+      "publishedAt": "Wed, 30 Dec 2026 15:26:46 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "47d0e1a25be93024be4096322a6306a7"
+    },
+    {
+      "title": "腾讯宣布游戏《矩阵：零日危机》2027 年 3 月 2 日在中国大陆停运",
+      "description": "<p>IT之家 12 月 30 日消息，《矩阵：零日危机》运营团队今日宣布，由于业务调整，腾讯将于 2027 年 3 月 2 日 11 点正式停止《矩阵：零日危机》在中国大陆地区的运营。</p><p>《矩阵：零日危机》是一款融合了虚拟多元世界题材的合作射击 PVE 端游，研发方为无端科技旗下的 PewPew Games 工作室，由腾讯负责发行，于 2025 年 7 月 30 日正式上线。</p><p style=\"text-align: center;\"><img class=\"no-alt-i",
+      "url": "https://www.ithome.com/1/050/056.htm",
+      "publishedAt": "Wed, 30 Dec 2026 15:24:46 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "accfe5b0bcaf58501bf7f2f4da02b646"
+    },
+    {
+      "title": "三星电子 2026 年第四季度股价累计下跌 34%，创 26 年来最大单季跌幅",
+      "description": "<p>IT之家 12 月 30 日消息，据彭博社当地时间 12 月 30 日报道，由于市场对人工智能（AI）前景的担忧加剧，给存储芯片利润前景蒙上阴影，三星电子股价创下自 2000 年以来的最差单季表现。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2025/11/bd47b90f-07be-4a7b-9104-9898391d8825.",
+      "url": "https://www.ithome.com/1/050/054.htm",
+      "publishedAt": "Wed, 30 Dec 2026 15:05:47 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "0bd0f6220b7e17321f532cf0df221a03"
+    },
+    {
+      "title": "玉渊潭天：智谱等国产大模型企业正推进国产芯片适配工作，近期会有好消息发布",
+      "description": "<p>IT之家 12 月 30 日消息，据中央广播电视总台新媒体新闻专栏“玉渊潭天”报道，智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取得成效。<strong>近期，就会有好消息发布</strong>。</p><p>中国国产 AI 芯片的市场格局正在发生显著变化。上海财经大学特聘教授胡延平分享了一组行业内部的数据：<strong>去年国产 AI 芯片整体市场份额约六成，今年预计将升至 80% 以上</strong>。</p><p>目前，中国首个全国产十万卡 AI 超集群已经正",
+      "url": "https://www.ithome.com/1/050/053.htm",
+      "publishedAt": "Wed, 30 Dec 2026 15:05:16 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "c3a1c3e86502c71d323411d50eddc44b"
+    },
+    {
+      "title": "字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑",
+      "description": "<p>IT之家 12 月 30 日消息，字节 TRAE 昨日（29 日）宣布，<strong>TRAE Agent Team 现已支持本地运行。</strong>可直接访问本地文件与工具，支持连接多台设备，云端与本地按需协同。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/56187ba1-995a-48f2-a11e-59",
+      "url": "https://www.ithome.com/1/050/050.htm",
+      "publishedAt": "Wed, 30 Dec 2026 14:41:59 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "9fea0005b2f3bc5a5c117096ae94c008"
+    },
+    {
+      "title": "壹号掌机 OneXPlayer 3 EVA 初号机联名版预售：英特尔 G3 Extreme 处理器、32GB+2TB 存储，首发 12999 元",
+      "description": "<p>IT之家 12 月 30 日消息，OneXPlayer 3 EVA 初号机联名限量版已于昨晚上架京东开启预售，仅有 32GB 内存 + 2TB 硬盘版本，定价为 12999 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/tnd5i7U\" target=\"_blank\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img",
+      "url": "https://www.ithome.com/1/050/049.htm",
+      "publishedAt": "Wed, 30 Dec 2026 14:33:15 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "26c579389daf62f7d9ee59ea717ecc16"
+    },
+    {
+      "title": "Snap Reaches $500 Million Deal With States Over Child Harms",
+      "description": "Snap Inc. agreed to pay as much as $500 million and add sweeping new guardrails to its popular Snapchat social-media platform to resolve child-safety claims brought by dozens of state attorneys general.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/snap-agrees-to-pay-as-much-as-500-million-to-settle-with-states",
+      "publishedAt": "Wed, 30 Dec 2026 14:27:24 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "fba7c3733b6ecfe9281547654274520f"
+    },
+    {
+      "title": "华为 nova 17 标准版手机现身官网：四色高清外观图公开，1 月 5 日发布",
+      "description": "<p>IT之家 12 月 30 日消息，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。华为官方昨日也公布了 nova 17 标准版的外观。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/01dd75f8-69fc-4aab-a211-8200087bd605",
+      "url": "https://www.ithome.com/1/050/048.htm",
+      "publishedAt": "Wed, 30 Dec 2026 14:24:30 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "6e63e9a52aa8925f1065bb4d1af0356c"
+    },
+    {
+      "title": "没有 NVLink 接口也能组 SLI？英伟达 RTX 5090 双卡跑分跻身 3DMark 前三",
+      "description": "<p>IT之家 12 月 30 日消息，英伟达（NVIDIA）已逐步放弃消费级显卡的 SLI（可扩展链接接口）技术，但玩家没有放弃。</p><p>根据 Madness! 今日分享的测试结果，他成功在 RTX 50 系列显卡上解锁了 SLI 功能，然后使用两张华硕 RTX 5090 显卡完成 3DMark 基准测试，并在 Time Spy Extreme 排行榜中取得第三名的成绩，一举打入 3DMark “名人堂”。</p><p style=\"text-align: center;\"><img c",
+      "url": "https://www.ithome.com/1/050/039.htm",
+      "publishedAt": "Wed, 30 Dec 2026 14:08:07 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "06f44d68b0f70b8c9d3e0bfe449d5202"
+    },
+    {
+      "title": "After years of waiting, some rare disease patients got first treatments this year",
+      "description": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
+      "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+      "publishedAt": "Wed, 30 Dec 2026 14:07:31 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "250eb37f93b6d0b992ac0e2fc531e5f6"
+    },
+    {
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "description": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "publishedAt": "Wed, 30 Dec 2026 13:48:53 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "e23cd63696b4c874ec0242e1cb5a2f43"
+    },
+    {
+      "title": "手机国补退出后地方接力：武汉“光谷钜惠”仍覆盖手机 3C 与智能家居，每件 15% 最高 500 元",
+      "description": "<p>IT之家 12 月 30 日消息，根据国家发改委、财政部 12 月 28 日联合印发的通知，手机、冰箱、电视等品类退出全国统一补贴范围，中央资金转向新能源车、燃气安全改造、适老化改造等更具针对性的方向。在此背景下，地方消费券开始承接部分品类的补贴功能。</p><p>有网友发现，武汉东湖高新区商务外事局早在 12 月 18 日就印发通知，公布了 2027 年“光谷钜惠”线上零售消费券方案。</p><p>2027 年“光谷钜惠”仍会对 3C 数码品类按产品实际销售价格不超过 15% 给予补贴，",
+      "url": "https://www.ithome.com/1/050/032.htm",
+      "publishedAt": "Wed, 30 Dec 2026 13:42:47 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "1d442674cd7e5331899733adbcf8b6ad"
+    }
+  ]
+}
