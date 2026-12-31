@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-31T16:59:28.688316",
+  "count": 20,
+  "news": [
+    {
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+      "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "publishedAt": "Wed, 30 Dec 2026 23:13:14 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "cddf028a32fb055418ccfb25320383ce"
+    },
+    {
+      "title": "Italy Startup Domyn Said to Make Last-Minute AI Gigafactory Bid",
+      "description": "Italian artificial intelligence startup Domyn SpA submitted a last-minute bid to build one of the European Union’s planned AI data centers in Italy, according to people familiar with the matter.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
+      "publishedAt": "Wed, 30 Dec 2026 22:55:48 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "7bfe1965f9e1dfb803e0c9f834c93d6f"
+    },
+    {
+      "title": "Hacker steals Gemini AI code, alarming security experts",
+      "description": "A hacker breached a cloud-testing environment and stole copies of code for versions of Google’s Gemini 4 Hydrogen and Gemini 4 Carbon artificial intelligence models. Lynn Doan reports. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video",
+      "publishedAt": "Wed, 30 Dec 2026 20:23:17 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "edc86fda3c498c75f86a2ce9cd8f77c0"
+    },
+    {
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "description": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "publishedAt": "Wed, 30 Dec 2026 19:47:49 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "26311c15c7e8cb6abe01696ccc905d07"
+    },
+    {
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "description": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "publishedAt": "Wed, 30 Dec 2026 18:24:15 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "ac80b637cd51a14d65e1ac0666e6e0a3"
+    },
+    {
+      "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+      "description": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
+      "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+      "publishedAt": "Wed, 30 Dec 2026 18:14:38 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "1d69dc4f6aa5d13654a23245cffda7b7"
+    },
+    {
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "description": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "publishedAt": "Wed, 30 Dec 2026 16:39:00 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "6e52bb3201215e98b3006cb723dc5c72"
+    },
+    {
+      "title": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+      "description": "Elon Musk said SpaceX and Anthropic PBC had resolved their differences over access to Anthropic’s artificial intelligence models, taking issue with a New York Times report that Musk’s company had been cut off from the technology after using it improp",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+      "publishedAt": "Wed, 30 Dec 2026 15:58:50 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "9e6f361a2ca1b3ae6b04bb8153bd5856"
+    },
+    {
+      "title": "Snap Reaches $500 Million Deal With States Over Child Harms",
+      "description": "Snap Inc. agreed to pay as much as $500 million and add sweeping new guardrails to its popular Snapchat social-media platform to resolve child-safety claims brought by dozens of state attorneys general.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/snap-agrees-to-pay-as-much-as-500-million-to-settle-with-states",
+      "publishedAt": "Wed, 30 Dec 2026 14:27:24 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "fba7c3733b6ecfe9281547654274520f"
+    },
+    {
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "description": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "publishedAt": "Wed, 30 Dec 2026 13:48:53 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "e23cd63696b4c874ec0242e1cb5a2f43"
+    },
+    {
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "description": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "publishedAt": "Wed, 30 Dec 2026 13:33:31 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "6209ea1a48cf010a8ef08763d751eb2d"
+    },
+    {
+      "title": "China Set to Start With Measured Retaliation to US Chip Move",
+      "description": "China is likely to take small steps of retaliation when sweeping US chip curbs take effect this weekend while keeping bigger countermeasures in reserve, according to Chinese government researchers and advisers.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs",
+      "publishedAt": "Wed, 30 Dec 2026 12:00:00 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "9ebb985c61c1391b95d389f91519e897"
+    },
+    {
+      "title": "AI Warnings Trigger a Push to Replace World’s Cryptography",
+      "description": "Recent warnings about threats to some widely used digital security systems have thrust a once-niche corner of math and technology into the spotlight.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography",
+      "publishedAt": "Wed, 30 Dec 2026 11:00:00 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "824a96f43c03bf1c7e9e9c16c3921025"
+    },
+    {
+      "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+      "description": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "publishedAt": "Wed, 30 Dec 2026 10:13:40 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "c184d7d372c24ed7f3f2db1dc47f3e66"
+    },
+    {
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "description": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "publishedAt": "Wed, 30 Dec 2026 07:50:23 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "801d8c71473683fb5f45c2ce12a21c58"
+    },
+    {
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "description": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "publishedAt": "Wed, 30 Dec 2026 04:51:27 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "71b7b0b9fa402f3413db0895d8f3f000"
+    },
+    {
+      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+      "description": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+      "publishedAt": "Tue, 29 Dec 2026 21:31:47 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "d7dda298e6d376ee49da7b0e2fceee66"
+    },
+    {
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "description": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "publishedAt": "Tue, 29 Dec 2026 21:08:46 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "1900a6580f3d22d910827cdefc8e55bc"
+    },
+    {
+      "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+      "description": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
+      "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+      "publishedAt": "Tue, 29 Dec 2026 18:28:32 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "4e77cd17a64babd79ff6290e1008ca32"
+    },
+    {
+      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "description": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "publishedAt": "Thu, 31 Dec 2026 16:52:54 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "5e301a4fe3c816ea867b8fdf150a7165"
+    }
+  ]
+}
