@@ -1,0 +1,206 @@
+{
+  "timestamp": "2027-01-02T15:59:34.894050",
+  "count": 20,
+  "news": [
+    {
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+      "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "publishedAt": "Wed, 30 Dec 2026 23:13:14 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "cddf028a32fb055418ccfb25320383ce"
+    },
+    {
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "description": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "publishedAt": "Wed, 30 Dec 2026 18:24:15 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "ac80b637cd51a14d65e1ac0666e6e0a3"
+    },
+    {
+      "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+      "description": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
+      "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+      "publishedAt": "Wed, 30 Dec 2026 18:14:38 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "1d69dc4f6aa5d13654a23245cffda7b7"
+    },
+    {
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "description": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "publishedAt": "Wed, 30 Dec 2026 04:51:27 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "71b7b0b9fa402f3413db0895d8f3f000"
+    },
+    {
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "description": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "publishedAt": "Thu, 31 Dec 2026 23:22:08 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "f7e0b4a65fbb320940333881d98dec56"
+    },
+    {
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "description": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "publishedAt": "Thu, 31 Dec 2026 20:07:56 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "ca30565b0239147e7141381d1f6f3c7a"
+    },
+    {
+      "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+      "description": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+      "publishedAt": "Thu, 31 Dec 2026 18:06:35 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "19dc815c757e95d493fe9a67ce10d7cd"
+    },
+    {
+      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "description": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+      "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+      "publishedAt": "Thu, 31 Dec 2026 17:45:33 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "4edf8ea3c8a3cd1d2a1e2d3752def0ec"
+    },
+    {
+      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+      "description": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+      "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+      "publishedAt": "Thu, 31 Dec 2026 17:37:44 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "a78be8aa5a14f834dd081c3014d12aa3"
+    },
+    {
+      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "description": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+      "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "publishedAt": "Thu, 31 Dec 2026 17:03:21 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "3b5544b02763ea9212b941a7a969d15a"
+    },
+    {
+      "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+      "description": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
+      "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+      "publishedAt": "Thu, 31 Dec 2026 16:20:58 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "a2bceaa8a2bc8ed5421a35c1ffde1995"
+    },
+    {
+      "title": "地平线CEO余凯：边缘计算是自动驾驶的技术基石",
+      "description": "作者：权小星\n　　随着人工智能行业的发展，以及应用场景的铺开，人工智能在加速融入到人们的生活、生产流程，而且随着人工智能产品的更新换代、智能计算场景的多样化，在对于人工智能硬件、算法及芯片的要求提高的同时，人工智能的主要攻坚方向也从云端向边缘侧迁移。\n　　可....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ifxeuwwr7419616.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 05:54:17 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "df920d5587ccf451e91b844caef3eaaa"
+    },
+    {
+      "title": "赚了10亿美金，陌陌却不是阿里投资的成功案例？",
+      "description": "原标题：赚了10亿美金，陌陌却不是阿里的成功案例？| 前操盘手回忆（五）\n　　虎嗅注：本文是《阿里投资：一个昔日操盘者的回忆和思考》的第五篇。在前面的章节里，张鸿平讲述了阿里投天宇朗通、投陌陌、投快的的故事。一个急需解答的问题或许是，作为产业资本，到底该如何衡....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6656954.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 04:38:57 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "577c855f6a4126a63ce896b54b1797f8"
+    },
+    {
+      "title": "解密阿里合伙人 “接班人”创新样本",
+      "description": "作者：李立\n　　刚在杭州落幕的阿里巴巴2018全球投资者大会，是阿里巴巴宣布“传承计划”之后的第一次投资者大会。作为阿里巴巴传承计划的重要基石，阿里独特的合伙人制度成为投资人和外界关注的焦点。\n　　表面上看，传承计划的直接体现是创始人马云交棒现任CEO 张勇，背后则....",
+      "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6563740.shtml",
+      "publishedAt": "Sun, 23 Sep 2018 03:42:46 GMT",
+      "source": {
+        "name": "科技要闻-新浪科技"
+      },
+      "hash": "fa033c8285014b7d9cad074a9c14c818"
+    },
+    {
+      "title": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+      "description": "\"We will keep going until all military objectives are completed,\" Trump said at a press conference at his Florida home Mar-a-Lago.",
+      "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+      "publishedAt": "Sat, 02 Jan 2027 15:51:44 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "366d148a522647c70339f90d6942e2b8"
+    },
+    {
+      "title": "只是想改个耳机设置都做不到：雷蛇用户吐槽 Win11 雷云吃掉约 17GB 内存、一度卡死、体验极差",
+      "description": "<p>IT之家 1 月 2 日消息，据 Wccftech，雷蛇用户 BHendo2K 今日在 Reddit 发帖吐槽，称其本来只是想修改一项耳机设置，结果雷云 4 直接卡死，相关后台进程占用了约 15～20GB 内存，到最后也没能成功修改设置。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/6cffdf43-9bc5-4edd",
+      "url": "https://www.ithome.com/1/051/008.htm",
+      "publishedAt": "Sat, 02 Jan 2027 15:38:25 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "adc5b02ab1f43c311736534467e3e405"
+    },
+    {
+      "title": "网易《无限大》都市开放世界游戏 1 月 9 日举行上线发布会，1 月 15 日全球公测",
+      "description": "<p>IT之家 1 月 2 日消息，网易游戏《无限大》今日宣布上线发布会将于 1 月 9 日 20:00 正式开播。</p><p>据官方公告，本次发布会将<strong>为玩家介绍游戏的主要玩法</strong>，并带来战斗系统、都市生活、多人联机等玩法的具体情报；开服福利与后续更新计划也将在直播中一并公开，直播期间还有兑换码掉落。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.",
+      "url": "https://www.ithome.com/1/051/007.htm",
+      "publishedAt": "Sat, 02 Jan 2027 15:36:40 GMT",
+      "source": {
+        "name": "IT之家"
+      },
+      "hash": "48515d6b82faad9e333510d9cdbc37f1"
+    },
+    {
+      "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+      "description": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+      "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+      "publishedAt": "Sat, 02 Jan 2027 15:22:08 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "51287d9e60d4542ec829aade8cfabf60"
+    },
+    {
+      "title": "CES 2027 Preview: Humanoids Return With More Competition, Pressure to Grow Up",
+      "description": "Humanoids are once again going to be everywhere at CES, the major tech conference kicking off next week in Las Vegas. But this time, the field will be more crowded, with Samsung Electronics Co. entering the segment and LG Electronics Inc. promising t",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/ces-2027-preview-humanoids-return-with-more-competition-pressure-to-grow-up",
+      "publishedAt": "Sat, 02 Jan 2027 15:00:17 GMT",
+      "source": {
+        "name": "Bloomberg Technology"
+      },
+      "hash": "e8ecf485cef8fe678ac236bf95248634"
+    },
+    {
+      "title": "Highly successful people achieve more by ‘doing less,’ says Harvard-trained psychologist",
+      "description": "\"January creates a false sense of urgency,\" writes psychologist Sabrina Romanoff. To really make a change in the new year, she says that the key is to do less.",
+      "url": "https://www.cnbc.com/make-it/2027/01/02/new-years-resolutions-how-to-stick-with-them.html",
+      "publishedAt": "Sat, 02 Jan 2027 15:00:01 GMT",
+      "source": {
+        "name": "US Top News and Analysis"
+      },
+      "hash": "df4761b39af4878dc18a3c7797836cec"
+    }
+  ]
+}
